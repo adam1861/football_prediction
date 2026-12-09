@@ -34,7 +34,10 @@ npm start -- --hostname 127.0.0.1 --port 3000
 python3 scripts/check_dashboard.py
 python3 scripts/audit_publication.py
 git diff --check
+bash scripts/verify_fresh_checkout.sh
 ```
+
+Dashboard source was also formatted with `npm exec --yes --package=prettier@3.5.3 -- prettier --write --no-semi app components next.config.mjs package.json tsconfig.json`.
 
 Results: seven tests passed; training leakage/integrity checks passed; Next.js production build and strict TypeScript passed, with static `/` and `/backtest.json` routes; npm audit reported zero known vulnerabilities at verification time. No API keys, databases, env files or live inference service are required.
 
@@ -46,9 +49,9 @@ Browser visual/hydration/interaction verification remains **unperformed**: the c
 
 ## Publication checks and blockers
 
-Read-only audit scope: all reachable Git refs, the two original commits, every historical tracked blob, and current tracked/nonignored files. `scripts/audit_publication.py` reports only paths/object IDs, never secret values. It checks common private key, GitHub/AWS/Google/Stripe token, credential-in-URL and literal secret-assignment patterns. Initial scan: **82 historical blobs, zero credential-pattern matches**. Rerun after commits to include the new objects. Also reviewed the original tree and commit changes for env files, datasets, identity-bearing URLs and public assets. No private dataset or credential file was found. A heuristic scan cannot prove the absence of every possible secret.
+Read-only audit scope: all reachable Git refs, the two original commits, every historical tracked blob, and current tracked/nonignored files. `scripts/audit_publication.py` reports only paths/object IDs, never secret values. It checks common private key, GitHub/AWS/Google/Stripe token, credential-in-URL and literal secret-assignment patterns. Initial scan: **82 historical blobs, zero credential-pattern matches**. Rerun after commits to include the new objects. Also reviewed the original tree and commit changes for env files, datasets, identity-bearing URLs and public assets. No private dataset or credential file was found. A follow-up scan after the implementation and formatting commits covered 112 historical blobs across four commits with zero matches. A heuristic scan cannot prove the absence of every possible secret.
 
-The current data contains team names, fixture dates and football results, with no player/contact profiles or private data. The current app uses no external artwork, logos, custom fonts, authentication or tracking integration. The former README's public Vercel/v0 project links were removed from the current README; they and the original author/committer email remain in history. No credential embedded in those links was identified. Existing Git identity exposure requires owner review; it was not rewritten.
+The current data contains team names, fixture dates and football results, with no player/contact profiles or private data. The current app uses no external artwork, logos, custom fonts, authentication or tracking integration. The former README's public Vercel/v0 project links were removed from the current README; they and the original author/committer email remain in history. No credential embedded in those links was identified. The four historical PNG/JPEG files were also inspected with Pillow: no GPS EXIF tags were found (the 1×1 placeholder retains orientation/resolution metadata). This does not establish asset rights. Existing Git identity exposure requires owner review; it was not rewritten. New review commits use the explicit `Codex <codex@localhost>` identity rather than claiming the owner authored these changes.
 
 **Unresolved publication decisions:**
 
@@ -61,4 +64,8 @@ No deployment was attempted; old hosted copies, v0 synchronization and any autom
 
 ## Fresh-checkout verification result
 
-Pending the isolated run immediately after the implementation commit; this section will be completed with observed results before handoff.
+**PASS.** `bash scripts/verify_fresh_checkout.sh` verified implementation commit `25f7a8f0bdb95175962d736d24b842ab4f3e3812` in `/tmp/football-reproduce-9IDUA5/repo`, starting without raw inputs, node_modules or a venv. It installed the pinned environments, downloaded/verified all seven files, regenerated a **byte-identical** `reports/experiment.json`, passed all seven tests, completed the production build and typecheck, and returned an unchanged Git diff. No experiment parameters were changed after seeing the test results.
+
+The same isolated checkout was subsequently advanced via Git to formatting commit `a687e73`, which changes only dashboard/TypeScript formatting; the model source and export are identical. Production build and typecheck were rerun for that final source. Subsequent review-report edits do not affect experiment or dashboard behavior.
+
+Complete initial-run terminal log: `/tmp/football-fresh-verification.log` (local temporary evidence, not a required project input). Run the checked-in verification script again to create another independent checkout. Pinned dependencies and deterministic training reproduced identical bytes in this Linux/Python 3.12 environment; other CPU/BLAS platforms may produce tiny floating-point differences.
