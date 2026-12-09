@@ -1,4 +1,6 @@
 import report from "@/reports/experiment.json"
+import snapshot from "@/reports/matchups.json"
+import { MatchPredictor } from "@/components/match-predictor"
 import { Header } from "@/components/header"
 import { PredictionsDashboard } from "@/components/predictions-dashboard"
 
@@ -8,6 +10,7 @@ const names = { H: "Home win", D: "Draw", A: "Away win" }
 
 export default function HomePage() {
   const { test, splits, failure_case: failure } = report
+  const { predictions: _precomputedPairs, ...predictorSnapshot } = snapshot
   const metrics = [
     { name: "Historical frequencies", value: test.baseline },
     { name: "Elo + form logistic regression", value: test.model },
@@ -21,20 +24,20 @@ export default function HomePage() {
       <main id="main">
         <section className="hero">
           <div>
-            <p className="eyebrow">One question. One held-out season.</p>
+            <p className="eyebrow">Choose two teams. Explore the outcome.</p>
             <h1>
-              Can team strength
+              Your match.
               <br />
-              beat the home advantage?
+              Three possible outcomes.
             </h1>
             <p className="hero-description">
-              Predict home win, draw, or away win before kickoff. Compare a
-              simple historical baseline with an interpretable model, then
-              examine every prediction.
+              Select a home and away team and get model-generated win, draw, and
+              loss probabilities. Then inspect how the model performed against a
+              simple baseline on a held-out season.
             </p>
             <div className="hero-links">
-              <a className="primary-link" href="#results">
-                Explore the results ↓
+              <a className="primary-link" href="#predict">
+                Choose your teams ↓
               </a>
               <a href="/backtest.json">Download experiment JSON ↗</a>
             </div>
@@ -66,6 +69,8 @@ export default function HomePage() {
             </p>
           </aside>
         </section>
+
+        <MatchPredictor snapshot={predictorSnapshot} />
 
         <section
           id="results"

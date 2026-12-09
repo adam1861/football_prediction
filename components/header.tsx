@@ -8,6 +8,7 @@ export function Header() {
         Football Forecast Lab
       </a>
       <nav aria-label="Main navigation">
+        <a href="#predict">Predict a match</a>
         <a href="#results">Results</a>
         <a href="#backtest">Backtest explorer</a>
         <a href="#method">Method</a>

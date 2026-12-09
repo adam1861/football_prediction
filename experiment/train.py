@@ -49,7 +49,7 @@ def load_matches():
     return sorted(rows, key=lambda m: (m['date'], m['home'], m['away']))
 
 
-def features(rows):
+def features(rows, return_state=False):
     """Use strictly earlier calendar dates; update only after a whole date batch.
 
     1500 for unseen teams; Elo K=20, home advantage=60, scale=400.
@@ -83,7 +83,14 @@ def features(rows):
             history[home].append((3 if gd > 0 else 1 if gd == 0 else 0, gd))
             history[away].append((3 if gd < 0 else 1 if gd == 0 else 0, -gd))
             last_seen[home] = last_seen[away] = date
-    return np.array(result, dtype=float)
+    x = np.array(result, dtype=float)
+    if return_state:
+        state = {team: dict(elo=ratings[team],
+                            points=float(np.mean([v[0] for v in history[team]])),
+                            goal_difference=float(np.mean([v[1] for v in history[team]])),
+                            last_match=last_seen[team]) for team in sorted(last_seen)}
+        return x, state
+    return x
 
 
 def leakage_audit(rows, x):

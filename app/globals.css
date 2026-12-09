@@ -663,3 +663,181 @@ footer span {
     font-size: 17px;
   }
 }
+
+/* Team selection and dated model inference. */
+.data-notice {
+  border: 1px solid #c8d4c9;
+  background: #edf2e7;
+  border-radius: 7px;
+  padding: 16px 20px;
+  margin: 24px 0;
+  font-size: 12px;
+}
+.data-notice strong {
+  font-size: 13px;
+}
+.data-notice p {
+  margin: 5px 0 0;
+}
+.data-notice.stale {
+  background: #f4ebd9;
+  border-color: #dfc69b;
+  color: #65491c;
+}
+.match-form {
+  display: flex;
+  align-items: end;
+  gap: 16px;
+  margin: 25px 0;
+}
+.match-form label {
+  display: grid;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  flex: 1;
+  min-width: 0;
+}
+.match-form select {
+  width: 100%;
+  min-width: 0;
+  padding: 14px 12px;
+  border: 1px solid #bdcabc;
+  border-radius: 5px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 14px;
+}
+.swap-teams {
+  height: 49px;
+  font-size: 23px;
+  padding: 3px 16px;
+}
+.predict-button {
+  background: var(--ink);
+  color: #fff;
+  padding: 14px 22px;
+  height: 49px;
+  white-space: nowrap;
+}
+.predict-error {
+  color: #9d2929;
+  font-size: 13px;
+}
+.predictor-empty {
+  border: 1px dashed #c8d4c9;
+  border-radius: 7px;
+  padding: 32px 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+.prediction-result {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  padding: 28px;
+  margin-top: 25px;
+}
+.prediction-result h3 {
+  font-size: 24px;
+}
+.favored-outcome {
+  font-size: 14px;
+}
+.outcome-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 24px 0;
+}
+.outcome {
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  font-size: 12px;
+}
+.outcome strong {
+  display: block;
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 8px 0 14px;
+  letter-spacing: -1px;
+}
+.outcome.favored {
+  background: #edf2e7;
+  border-color: #adc48f;
+}
+.prediction-explanation {
+  margin: 20px 0;
+}
+.prediction-explanation summary {
+  font-size: 13px;
+}
+.prediction-explanation td {
+  font-size: 14px;
+}
+@media (max-width: 700px) {
+  .match-form {
+    flex-wrap: wrap;
+  }
+  .match-form label {
+    flex-basis: 40%;
+  }
+  .swap-teams {
+    padding: 3px 10px;
+  }
+  .predict-button {
+    width: 100%;
+  }
+  .outcome-grid {
+    gap: 8px;
+  }
+  .outcome {
+    padding: 12px;
+  }
+  .outcome strong {
+    font-size: 27px;
+  }
+  .prediction-result {
+    padding: 20px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+.site-header nav {
+  flex-wrap: wrap;
+  row-gap: 8px;
+}
+@media (max-width: 500px) {
+  .match-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .match-form label {
+    flex-basis: auto;
+  }
+  .swap-teams {
+    align-self: center;
+  }
+  .outcome-grid {
+    grid-template-columns: 1fr;
+  }
+  .outcome {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    column-gap: 18px;
+  }
+  .outcome strong {
+    font-size: 28px;
+    margin: 0;
+  }
+  .outcome meter {
+    grid-column: 1 / -1;
+  }
+}

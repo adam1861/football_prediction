@@ -1,0 +1,28 @@
+{
+  "dataset": "OpenFootball football.json / English Premier League",
+  "revision": "e0819dc1af0f2e38c95e7c402529725d16316b71",
+  "license": "CC0-1.0",
+  "license_url": "https://github.com/openfootball/football.json/blob/e0819dc1af0f2e38c95e7c402529725d16316b71/LICENSE.md",
+  "as_of": "2026-12-09",
+  "max_age_days": 7,
+  "files": [
+    {
+      "season": "2024-25",
+      "path": "data/raw/inference/e0819dc1af0f2e38c95e7c402529725d16316b71/2024-25.json",
+      "url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2024-25/en.1.json",
+      "sha256": "c3d18f552d83382cd4b6b21127adbbfe38e7f8618ddc979fb5404f2df07d0a75"
+    },
+    {
+      "season": "2025-26",
+      "path": "data/raw/inference/e0819dc1af0f2e38c95e7c402529725d16316b71/2025-26.json",
+      "url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2025-26/en.1.json",
+      "sha256": "d6070bdf731546ccf97767f062e8af4bd26dd309dee69f6092025bf9c78f43c1"
+    },
+    {
+      "season": "2026-27",
+      "path": "data/raw/inference/e0819dc1af0f2e38c95e7c402529725d16316b71/2026-27.json",
+      "url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2026-27/en.1.json",
+      "sha256": "bb91f0ab3e8359df163bb9ec98549bfed85e200dd4c32f3bd606b5890d932dd2"
+    }
+  ]
+}

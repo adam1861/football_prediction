@@ -1,0 +1,5467 @@
+{
+  "model_version": "elo-form-logit-v1",
+  "experiment_fingerprint": "1c00b2db454ecd82e33e746afcdf31b38aa2b582ade1856f5f85d23ed00d7921",
+  "pipeline_fingerprint": "494e1900b6b73d545b3ebd70703e99429de068b1ea7aa2eb3aeb13fe96309c15",
+  "data_through": "2026-09-20",
+  "snapshot_date": "2026-12-09",
+  "max_age_days": 7,
+  "source_age_days": 80,
+  "stale": true,
+  "warnings": [
+    "Source results are 80 days behind the snapshot date. These are dated scenario estimates, not current forecasts.",
+    "Some past-dated fixtures have no published result; their scores were excluded. Team histories may be incomplete."
+  ],
+  "pending_results": {
+    "2024-25": 0,
+    "2025-26": 0,
+    "2026-27": 90
+  },
+  "model_fit_through": "2023-05-28",
+  "source_revision": "e0819dc1af0f2e38c95e7c402529725d16316b71",
+  "season": "2026-27",
+  "history_matches": 3470,
+  "teams": {
+    "AFC Bournemouth": {
+      "elo": 1587.0477470209232,
+      "points": 0.6,
+      "goal_difference": -0.4,
+      "last_match": "2026-09-20"
+    },
+    "Arsenal FC": {
+      "elo": 1763.0981825009817,
+      "points": 2.4,
+      "goal_difference": 0.8,
+      "last_match": "2026-09-19"
+    },
+    "Aston Villa FC": {
+      "elo": 1605.416710762419,
+      "points": 0.8,
+      "goal_difference": -1.0,
+      "last_match": "2026-09-19"
+    },
+    "Brentford FC": {
+      "elo": 1581.5843182840354,
+      "points": 1.8,
+      "goal_difference": 1.2,
+      "last_match": "2026-09-18"
+    },
+    "Brighton & Hove Albion FC": {
+      "elo": 1596.4353145100633,
+      "points": 2.0,
+      "goal_difference": 2.2,
+      "last_match": "2026-09-19"
+    },
+    "Chelsea FC": {
+      "elo": 1576.2666970088574,
+      "points": 1.4,
+      "goal_difference": -0.4,
+      "last_match": "2026-09-18"
+    },
+    "Coventry City FC": {
+      "elo": 1487.636503165823,
+      "points": 0.6,
+      "goal_difference": -1.8,
+      "last_match": "2026-09-19"
+    },
+    "Crystal Palace FC": {
+      "elo": 1516.8813262820113,
+      "points": 0.8,
+      "goal_difference": -1.0,
+      "last_match": "2026-09-20"
+    },
+    "Everton FC": {
+      "elo": 1552.3576010060692,
+      "points": 1.8,
+      "goal_difference": 0.6,
+      "last_match": "2026-09-19"
+    },
+    "Fulham FC": {
+      "elo": 1521.2842872635667,
+      "points": 0.4,
+      "goal_difference": -0.6,
+      "last_match": "2026-09-20"
+    },
+    "Hull City AFC": {
+      "elo": 1520.3981759087665,
+      "points": 1.6,
+      "goal_difference": 0.4,
+      "last_match": "2026-09-19"
+    },
+    "Ipswich Town FC": {
+      "elo": 1410.4792341171649,
+      "points": 1.2,
+      "goal_difference": -0.8,
+      "last_match": "2026-09-19"
+    },
+    "Leeds United FC": {
+      "elo": 1534.5345631197404,
+      "points": 1.8,
+      "goal_difference": 0.8,
+      "last_match": "2026-09-20"
+    },
+    "Liverpool FC": {
+      "elo": 1652.8326769927219,
+      "points": 1.8,
+      "goal_difference": 0.6,
+      "last_match": "2026-09-20"
+    },
+    "Manchester City FC": {
+      "elo": 1759.886765726476,
+      "points": 3.0,
+      "goal_difference": 1.6,
+      "last_match": "2026-09-20"
+    },
+    "Manchester United FC": {
+      "elo": 1622.059232397283,
+      "points": 1.0,
+      "goal_difference": 0.0,
+      "last_match": "2026-09-20"
+    },
+    "Newcastle United FC": {
+      "elo": 1566.7234532003704,
+      "points": 1.6,
+      "goal_difference": 0.0,
+      "last_match": "2026-09-19"
+    },
+    "Nottingham Forest FC": {
+      "elo": 1530.4862431343277,
+      "points": 1.0,
+      "goal_difference": -0.2,
+      "last_match": "2026-09-19"
+    },
+    "Sunderland AFC": {
+      "elo": 1539.0140577453928,
+      "points": 0.8,
+      "goal_difference": -0.8,
+      "last_match": "2026-09-20"
+    },
+    "Tottenham Hotspur FC": {
+      "elo": 1461.976573295673,
+      "points": 0.4,
+      "goal_difference": -1.2,
+      "last_match": "2026-09-19"
+    }
+  },
+  "predictions": [
+    {
+      "home": "AFC Bournemouth",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.22523164935082443,
+        "D": 0.2384531977627252,
+        "A": 0.5363151528864504
+      },
+      "features": {
+        "elo_difference": -176.05043548005847,
+        "last5_points_difference": -1.7999999999999998,
+        "last5_goal_difference": -1.2000000000000002
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.45079038034479896,
+        "D": 0.24018901392674957,
+        "A": 0.3090206057284515
+      },
+      "features": {
+        "elo_difference": -18.36896374149569,
+        "last5_points_difference": -0.20000000000000007,
+        "last5_goal_difference": 0.6
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.39269511596035206,
+        "D": 0.2595154814407604,
+        "A": 0.3477894025988875
+      },
+      "features": {
+        "elo_difference": 5.463428736887863,
+        "last5_points_difference": -1.2000000000000002,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.33783267096310193,
+        "D": 0.26533903854016083,
+        "A": 0.3968282904967372
+      },
+      "features": {
+        "elo_difference": -9.38756748914011,
+        "last5_points_difference": -1.4,
+        "last5_goal_difference": -2.6
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.462728690883592,
+        "D": 0.24472265775178936,
+        "A": 0.29254865136461866
+      },
+      "features": {
+        "elo_difference": 10.781050012065862,
+        "last5_points_difference": -0.7999999999999999,
+        "last5_goal_difference": 0.0
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.6131693241715359,
+        "D": 0.20954316532795872,
+        "A": 0.17728751050050534
+      },
+      "features": {
+        "elo_difference": 99.41124385510034,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": 1.4
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.5511815380850669,
+        "D": 0.22737341100020897,
+        "A": 0.2214450509147242
+      },
+      "features": {
+        "elo_difference": 70.16642073891194,
+        "last5_points_difference": -0.20000000000000007,
+        "last5_goal_difference": 0.6
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.45052476328240704,
+        "D": 0.2530562720634636,
+        "A": 0.29641896465412926
+      },
+      "features": {
+        "elo_difference": 34.69014601485401,
+        "last5_points_difference": -1.2000000000000002,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.5275725993252433,
+        "D": 0.23240449538385627,
+        "A": 0.2400229052909005
+      },
+      "features": {
+        "elo_difference": 65.76345975735649,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 0.19999999999999996
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.4938744670576498,
+        "D": 0.24653482217931025,
+        "A": 0.2595907107630399
+      },
+      "features": {
+        "elo_difference": 66.64957111215676,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.6547199814054352,
+        "D": 0.20364429250324403,
+        "A": 0.14163572609132086
+      },
+      "features": {
+        "elo_difference": 176.56851290375835,
+        "last5_points_difference": -0.6,
+        "last5_goal_difference": 0.4
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.46238676495567793,
+        "D": 0.2531856789366326,
+        "A": 0.2844275561076895
+      },
+      "features": {
+        "elo_difference": 52.513183901182856,
+        "last5_points_difference": -1.2000000000000002,
+        "last5_goal_difference": -1.2000000000000002
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.33812940204690406,
+        "D": 0.2539230246684028,
+        "A": 0.4079475732846931
+      },
+      "features": {
+        "elo_difference": -65.78492997179865,
+        "last5_points_difference": -1.2000000000000002,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.20676929430133345,
+        "D": 0.2403786283929767,
+        "A": 0.5528520773056899
+      },
+      "features": {
+        "elo_difference": -172.8390187055527,
+        "last5_points_difference": -2.4,
+        "last5_goal_difference": -2.0
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.39129759347648085,
+        "D": 0.24907274704898305,
+        "A": 0.35962965947453607
+      },
+      "features": {
+        "elo_difference": -35.011485376359815,
+        "last5_points_difference": -0.4,
+        "last5_goal_difference": -0.4
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.45806230515855023,
+        "D": 0.24815363683664188,
+        "A": 0.293784058004808
+      },
+      "features": {
+        "elo_difference": 20.32429382055284,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -0.4
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.5040466793944994,
+        "D": 0.239903074064544,
+        "A": 0.2560502465409565
+      },
+      "features": {
+        "elo_difference": 56.561503886595574,
+        "last5_points_difference": -0.4,
+        "last5_goal_difference": -0.2
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.5182909529056984,
+        "D": 0.23394198705297758,
+        "A": 0.2477670600413239
+      },
+      "features": {
+        "elo_difference": 48.03368927553038,
+        "last5_points_difference": -0.20000000000000007,
+        "last5_goal_difference": 0.4
+      }
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.6153418967308719,
+        "D": 0.21120804886019207,
+        "A": 0.17345005440893596
+      },
+      "features": {
+        "elo_difference": 125.07117372525022,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 0.7999999999999999
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.6725057660565884,
+        "D": 0.18975138429562194,
+        "A": 0.13774284964778974
+      },
+      "features": {
+        "elo_difference": 176.05043548005847,
+        "last5_points_difference": 1.7999999999999998,
+        "last5_goal_difference": 1.2000000000000002
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.6774537851326498,
+        "D": 0.18634415564605133,
+        "A": 0.1362020592212991
+      },
+      "features": {
+        "elo_difference": 157.68147173856278,
+        "last5_points_difference": 1.5999999999999999,
+        "last5_goal_difference": 1.8
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.6246433247779861,
+        "D": 0.21310688335767175,
+        "A": 0.16224979186434213
+      },
+      "features": {
+        "elo_difference": 181.51386421694633,
+        "last5_points_difference": 0.5999999999999999,
+        "last5_goal_difference": -0.3999999999999999
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.5714380961815,
+        "D": 0.2317001409272325,
+        "A": 0.19686176289126753
+      },
+      "features": {
+        "elo_difference": 166.66286799091836,
+        "last5_points_difference": 0.3999999999999999,
+        "last5_goal_difference": -1.4000000000000001
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.6856596509763833,
+        "D": 0.18720349349336182,
+        "A": 0.127136855530255
+      },
+      "features": {
+        "elo_difference": 186.83148549212433,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 1.2000000000000002
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.7928832002160775,
+        "D": 0.1398813772775301,
+        "A": 0.06723542250639236
+      },
+      "features": {
+        "elo_difference": 275.4616793351588,
+        "last5_points_difference": 1.7999999999999998,
+        "last5_goal_difference": 2.6
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.7514310739526558,
+        "D": 0.16002644908136118,
+        "A": 0.08854247696598291
+      },
+      "features": {
+        "elo_difference": 246.2168562189704,
+        "last5_points_difference": 1.5999999999999999,
+        "last5_goal_difference": 1.8
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.674337491881061,
+        "D": 0.1955389813545676,
+        "A": 0.1301235267643714
+      },
+      "features": {
+        "elo_difference": 210.74058149491248,
+        "last5_points_difference": 0.5999999999999999,
+        "last5_goal_difference": 0.20000000000000007
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.7348359669109005,
+        "D": 0.1671130252238536,
+        "A": 0.09805100786524591
+      },
+      "features": {
+        "elo_difference": 241.81389523741495,
+        "last5_points_difference": 2.0,
+        "last5_goal_difference": 1.4
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.7082854827139456,
+        "D": 0.18252722043376776,
+        "A": 0.10918729685228648
+      },
+      "features": {
+        "elo_difference": 242.70000659221523,
+        "last5_points_difference": 0.7999999999999998,
+        "last5_goal_difference": 0.4
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.8169799486379256,
+        "D": 0.13118544366787427,
+        "A": 0.051834607694200195
+      },
+      "features": {
+        "elo_difference": 352.6189483838168,
+        "last5_points_difference": 1.2,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.6834866969965995,
+        "D": 0.1932063569868713,
+        "A": 0.12330694601652924
+      },
+      "features": {
+        "elo_difference": 228.56361938124132,
+        "last5_points_difference": 0.5999999999999999,
+        "last5_goal_difference": 0.0
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.5742085182574096,
+        "D": 0.2226108769186728,
+        "A": 0.20318060482391764
+      },
+      "features": {
+        "elo_difference": 110.26550550825982,
+        "last5_points_difference": 0.5999999999999999,
+        "last5_goal_difference": 0.20000000000000007
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.41940371215927663,
+        "D": 0.2517095427623857,
+        "A": 0.3288867450783378
+      },
+      "features": {
+        "elo_difference": 3.2114167745057784,
+        "last5_points_difference": -0.6000000000000001,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.6257207575303473,
+        "D": 0.20561613885645932,
+        "A": 0.16866310361319334
+      },
+      "features": {
+        "elo_difference": 141.03895010369865,
+        "last5_points_difference": 1.4,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.6813020977792705,
+        "D": 0.19054318471638743,
+        "A": 0.1281547175043421
+      },
+      "features": {
+        "elo_difference": 196.3747293006113,
+        "last5_points_difference": 0.7999999999999998,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.7170021467265552,
+        "D": 0.17617452706612496,
+        "A": 0.10682332620731977
+      },
+      "features": {
+        "elo_difference": 232.61193936665404,
+        "last5_points_difference": 1.4,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.7282134863318537,
+        "D": 0.16968789705263537,
+        "A": 0.10209861661551094
+      },
+      "features": {
+        "elo_difference": 224.08412475558885,
+        "last5_points_difference": 1.5999999999999999,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.7937356601775051,
+        "D": 0.14064602887277672,
+        "A": 0.06561831094971825
+      },
+      "features": {
+        "elo_difference": 301.1216092053087,
+        "last5_points_difference": 2.0,
+        "last5_goal_difference": 2.0
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.44012131847026653,
+        "D": 0.24674966984480753,
+        "A": 0.31312901168492596
+      },
+      "features": {
+        "elo_difference": 18.36896374149569,
+        "last5_points_difference": 0.20000000000000007,
+        "last5_goal_difference": -0.6
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.2216401375289665,
+        "D": 0.24069938603932306,
+        "A": 0.5376604764317104
+      },
+      "features": {
+        "elo_difference": -157.68147173856278,
+        "last5_points_difference": -1.5999999999999999,
+        "last5_goal_difference": -1.8
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.38757460626338064,
+        "D": 0.2627337855271877,
+        "A": 0.3496916082094316
+      },
+      "features": {
+        "elo_difference": 23.832392478383554,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -2.2
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.3330758710044643,
+        "D": 0.26834623995573387,
+        "A": 0.39857788903980185
+      },
+      "features": {
+        "elo_difference": 8.98139625235558,
+        "last5_points_difference": -1.2,
+        "last5_goal_difference": -3.2
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.45733469562547024,
+        "D": 0.24810455661043948,
+        "A": 0.29456074776409025
+      },
+      "features": {
+        "elo_difference": 29.150013753561552,
+        "last5_points_difference": -0.5999999999999999,
+        "last5_goal_difference": -0.6
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.6078650509382115,
+        "D": 0.2130851048333555,
+        "A": 0.179049844228433
+      },
+      "features": {
+        "elo_difference": 117.78020759659603,
+        "last5_points_difference": 0.20000000000000007,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.5457168509223645,
+        "D": 0.2309219503053697,
+        "A": 0.22336119877226585
+      },
+      "features": {
+        "elo_difference": 88.53538448040763,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": 0.0
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.4451465869218933,
+        "D": 0.25648048388588846,
+        "A": 0.2983729291922182
+      },
+      "features": {
+        "elo_difference": 53.0591097563497,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.5220948534876835,
+        "D": 0.2359198823269131,
+        "A": 0.24198526418540334
+      },
+      "features": {
+        "elo_difference": 84.13242349885218,
+        "last5_points_difference": 0.4,
+        "last5_goal_difference": -0.4
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.488393203325876,
+        "D": 0.25008298575096266,
+        "A": 0.26152381092316146
+      },
+      "features": {
+        "elo_difference": 85.01853485365245,
+        "last5_points_difference": -0.8,
+        "last5_goal_difference": -1.4
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.6495847371236834,
+        "D": 0.20725513386222424,
+        "A": 0.14316012901409245
+      },
+      "features": {
+        "elo_difference": 194.93747664525404,
+        "last5_points_difference": -0.3999999999999999,
+        "last5_goal_difference": -0.19999999999999996
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.45696701447998567,
+        "D": 0.2566678260822557,
+        "A": 0.2863651594377586
+      },
+      "features": {
+        "elo_difference": 70.88214764267855,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -1.8
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.3333966081080676,
+        "D": 0.2568225543028537,
+        "A": 0.4097808375890786
+      },
+      "features": {
+        "elo_difference": -47.415966230302956,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.2034001733488949,
+        "D": 0.2425570844490565,
+        "A": 0.5540427422020486
+      },
+      "features": {
+        "elo_difference": -154.470054964057,
+        "last5_points_difference": -2.2,
+        "last5_goal_difference": -2.6
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.38621327339269285,
+        "D": 0.2521732798446475,
+        "A": 0.3616134467626596
+      },
+      "features": {
+        "elo_difference": -16.642521634864124,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.4526727729217875,
+        "D": 0.2515552013187936,
+        "A": 0.295772025759419
+      },
+      "features": {
+        "elo_difference": 38.69325756204853,
+        "last5_points_difference": -0.8,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.49856953674663007,
+        "D": 0.24341292310368332,
+        "A": 0.2580175401496864
+      },
+      "features": {
+        "elo_difference": 74.93046762809126,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.5128157626796931,
+        "D": 0.2374371933471047,
+        "A": 0.24974704397320216
+      },
+      "features": {
+        "elo_difference": 66.40265301702607,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": -0.19999999999999996
+      }
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.6100363976907052,
+        "D": 0.21478431563664796,
+        "A": 0.17517928667264684
+      },
+      "features": {
+        "elo_difference": 143.4401374667459,
+        "last5_points_difference": 0.4,
+        "last5_goal_difference": 0.19999999999999996
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.4993254997306233,
+        "D": 0.2257036844366494,
+        "A": 0.27497081583272737
+      },
+      "features": {
+        "elo_difference": -5.463428736887863,
+        "last5_points_difference": 1.2000000000000002,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.26643788164664944,
+        "D": 0.23328846846978696,
+        "A": 0.5002736498835636
+      },
+      "features": {
+        "elo_difference": -181.51386421694633,
+        "last5_points_difference": -0.5999999999999999,
+        "last5_goal_difference": 0.3999999999999999
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.5047431111196204,
+        "D": 0.2224192980648013,
+        "A": 0.2728375908155783
+      },
+      "features": {
+        "elo_difference": -23.832392478383554,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 2.2
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.3882285409539061,
+        "D": 0.25217993604556926,
+        "A": 0.3595915230005246
+      },
+      "features": {
+        "elo_difference": -14.850996226027974,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -1.0000000000000002
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.5165491844213125,
+        "D": 0.2259347321992875,
+        "A": 0.2575160833794
+      },
+      "features": {
+        "elo_difference": 5.3176212751779985,
+        "last5_points_difference": 0.40000000000000013,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.6619796351413727,
+        "D": 0.18709460981234854,
+        "A": 0.15092575504627884
+      },
+      "features": {
+        "elo_difference": 93.94781511821247,
+        "last5_points_difference": 1.2000000000000002,
+        "last5_goal_difference": 3.0
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.603145969303672,
+        "D": 0.20577424204817768,
+        "A": 0.19107978864815023
+      },
+      "features": {
+        "elo_difference": 64.70299200202408,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 2.2
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.5041977498421268,
+        "D": 0.23421942369924129,
+        "A": 0.2615828264586318
+      },
+      "features": {
+        "elo_difference": 29.226717277966145,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": 0.6
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.5803587948863302,
+        "D": 0.21143770165152836,
+        "A": 0.20820350346214142
+      },
+      "features": {
+        "elo_difference": 60.30003102046862,
+        "last5_points_difference": 1.4,
+        "last5_goal_difference": 1.7999999999999998
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.5472513874669098,
+        "D": 0.22592908006723375,
+        "A": 0.2268195324658564
+      },
+      "features": {
+        "elo_difference": 61.1861423752689,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 0.7999999999999999
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.7003659476004659,
+        "D": 0.18016284681876657,
+        "A": 0.11947120558076756
+      },
+      "features": {
+        "elo_difference": 171.10508416687048,
+        "last5_points_difference": 0.6000000000000001,
+        "last5_goal_difference": 2.0
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.5160214536388215,
+        "D": 0.23368189520891033,
+        "A": 0.25029665115226823
+      },
+      "features": {
+        "elo_difference": 47.04975516429499,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": 0.3999999999999999
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.3887378459359446,
+        "D": 0.24143461511479167,
+        "A": 0.3698275389492636
+      },
+      "features": {
+        "elo_difference": -71.24835870868651,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": 0.6
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.24571107741249695,
+        "D": 0.23624254342169188,
+        "A": 0.5180463791658112
+      },
+      "features": {
+        "elo_difference": -178.30244744244055,
+        "last5_points_difference": -1.2,
+        "last5_goal_difference": -0.40000000000000013
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.44421723052375134,
+        "D": 0.23385033697492713,
+        "A": 0.32193243250132153
+      },
+      "features": {
+        "elo_difference": -40.47491411324768,
+        "last5_points_difference": 0.8,
+        "last5_goal_difference": 1.2
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.5118283796259214,
+        "D": 0.22932110145148848,
+        "A": 0.25885051892259014
+      },
+      "features": {
+        "elo_difference": 14.860865083664976,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 1.2
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.5573521966170277,
+        "D": 0.2193907628372916,
+        "A": 0.22325704054568066
+      },
+      "features": {
+        "elo_difference": 51.09807514970771,
+        "last5_points_difference": 0.8,
+        "last5_goal_difference": 1.4
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.5713448765750446,
+        "D": 0.2132831026415374,
+        "A": 0.215372020783418
+      },
+      "features": {
+        "elo_difference": 42.570260538642515,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 2.0
+      }
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.6639498913542554,
+        "D": 0.1884746081434483,
+        "A": 0.14757550050229626
+      },
+      "features": {
+        "elo_difference": 119.60774498836236,
+        "last5_points_difference": 1.4,
+        "last5_goal_difference": 2.4
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.5569363225305721,
+        "D": 0.21182085310868365,
+        "A": 0.23124282436074425
+      },
+      "features": {
+        "elo_difference": 9.38756748914011,
+        "last5_points_difference": 1.4,
+        "last5_goal_difference": 2.6
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.3172159891597781,
+        "D": 0.2337010352533701,
+        "A": 0.4490829755868518
+      },
+      "features": {
+        "elo_difference": -166.66286799091836,
+        "last5_points_difference": -0.3999999999999999,
+        "last5_goal_difference": 1.4000000000000001
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.562323148337572,
+        "D": 0.20849531186041764,
+        "A": 0.22918153980201036
+      },
+      "features": {
+        "elo_difference": -8.98139625235558,
+        "last5_points_difference": 1.2,
+        "last5_goal_difference": 3.2
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.5034163503864766,
+        "D": 0.2315084891109332,
+        "A": 0.2650751605025903
+      },
+      "features": {
+        "elo_difference": 14.850996226027974,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 1.0000000000000002
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.5734241541296508,
+        "D": 0.2110355243750517,
+        "A": 0.21554032149529762
+      },
+      "features": {
+        "elo_difference": 20.168617501205972,
+        "last5_points_difference": 0.6000000000000001,
+        "last5_goal_difference": 2.6
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.7093666477145253,
+        "D": 0.16869246274147714,
+        "A": 0.12194088954399751
+      },
+      "features": {
+        "elo_difference": 108.79881134424045,
+        "last5_points_difference": 1.4,
+        "last5_goal_difference": 4.0
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.6553390988009627,
+        "D": 0.18812344669427034,
+        "A": 0.1565374545047669
+      },
+      "features": {
+        "elo_difference": 79.55398822805205,
+        "last5_points_difference": 1.2,
+        "last5_goal_difference": 3.2
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.5611544659374219,
+        "D": 0.21933740205457963,
+        "A": 0.21950813200799846
+      },
+      "features": {
+        "elo_difference": 44.07771350399412,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.6341013385900145,
+        "D": 0.19438054513316366,
+        "A": 0.17151811627682187
+      },
+      "features": {
+        "elo_difference": 75.1510272464966,
+        "last5_points_difference": 1.6,
+        "last5_goal_difference": 2.8000000000000003
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.6024555704783972,
+        "D": 0.2092755797240144,
+        "A": 0.18826884979758843
+      },
+      "features": {
+        "elo_difference": 76.03713860129687,
+        "last5_points_difference": 0.3999999999999999,
+        "last5_goal_difference": 1.8000000000000003
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.7434599454926375,
+        "D": 0.16091852966437212,
+        "A": 0.09562152484299032
+      },
+      "features": {
+        "elo_difference": 185.95608039289846,
+        "last5_points_difference": 0.8,
+        "last5_goal_difference": 3.0
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.5724903606684254,
+        "D": 0.21813921887168963,
+        "A": 0.20937042045988508
+      },
+      "features": {
+        "elo_difference": 61.90075139032297,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 1.4000000000000001
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.4464524415130603,
+        "D": 0.2333061469318826,
+        "A": 0.3202414115550572
+      },
+      "features": {
+        "elo_difference": -56.39736248265854,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.29423486989250325,
+        "D": 0.2380322380124387,
+        "A": 0.4677328920950581
+      },
+      "features": {
+        "elo_difference": -163.45145121641258,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": 0.6000000000000001
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.5026718600045486,
+        "D": 0.22265653193790913,
+        "A": 0.2746716080575424
+      },
+      "features": {
+        "elo_difference": -25.623917887219704,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 2.2
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.568729893623102,
+        "D": 0.21440454096314604,
+        "A": 0.21686556541375188
+      },
+      "features": {
+        "elo_difference": 29.71186130969295,
+        "last5_points_difference": 0.3999999999999999,
+        "last5_goal_difference": 2.2
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.6122856098147074,
+        "D": 0.2027920569626549,
+        "A": 0.18492233322263776
+      },
+      "features": {
+        "elo_difference": 65.94907137573568,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 2.4000000000000004
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.6256583602759627,
+        "D": 0.19651858633050845,
+        "A": 0.17782305339352894
+      },
+      "features": {
+        "elo_difference": 57.42125676467049,
+        "last5_points_difference": 1.2,
+        "last5_goal_difference": 3.0
+      }
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.711016697103725,
+        "D": 0.16982655940007246,
+        "A": 0.11915674349620271
+      },
+      "features": {
+        "elo_difference": 134.45874121439033,
+        "last5_points_difference": 1.6,
+        "last5_goal_difference": 3.4000000000000004
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.42803668886115576,
+        "D": 0.24176638557510663,
+        "A": 0.33019692556373764
+      },
+      "features": {
+        "elo_difference": -10.781050012065862,
+        "last5_points_difference": 0.7999999999999999,
+        "last5_goal_difference": 0.0
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.2116682651909404,
+        "D": 0.23158640919253182,
+        "A": 0.5567453256165278
+      },
+      "features": {
+        "elo_difference": -186.83148549212433,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -1.2000000000000002
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.43330290173203856,
+        "D": 0.2385907935231148,
+        "A": 0.32810630474484664
+      },
+      "features": {
+        "elo_difference": -29.150013753561552,
+        "last5_points_difference": 0.5999999999999999,
+        "last5_goal_difference": 0.6
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.3757630536041855,
+        "D": 0.25662882306759294,
+        "A": 0.3676081233282216
+      },
+      "features": {
+        "elo_difference": -5.3176212751779985,
+        "last5_points_difference": -0.40000000000000013,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.32162737838176253,
+        "D": 0.26105745502549416,
+        "A": 0.41731516659274326
+      },
+      "features": {
+        "elo_difference": -20.168617501205972,
+        "last5_points_difference": -0.6000000000000001,
+        "last5_goal_difference": -2.6
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.5978914775186479,
+        "D": 0.21115386149698204,
+        "A": 0.19095466098437
+      },
+      "features": {
+        "elo_difference": 88.63019384303448,
+        "last5_points_difference": 0.7999999999999999,
+        "last5_goal_difference": 1.4
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.5347287349746586,
+        "D": 0.2279618233683023,
+        "A": 0.23730944165703907
+      },
+      "features": {
+        "elo_difference": 59.38537072684608,
+        "last5_points_difference": 0.5999999999999999,
+        "last5_goal_difference": 0.6
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.4334175609338263,
+        "D": 0.2515871916523648,
+        "A": 0.31499524741380897
+      },
+      "features": {
+        "elo_difference": 23.909096002788147,
+        "last5_points_difference": -0.40000000000000013,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.5107781081009337,
+        "D": 0.23252955093944944,
+        "A": 0.2566923409596169
+      },
+      "features": {
+        "elo_difference": 54.982409745290624,
+        "last5_points_difference": 0.9999999999999999,
+        "last5_goal_difference": 0.19999999999999996
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.4769891838143624,
+        "D": 0.246067248126684,
+        "A": 0.27694356805895365
+      },
+      "features": {
+        "elo_difference": 55.8685211000909,
+        "last5_points_difference": -0.20000000000000018,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.6408607283373602,
+        "D": 0.20599842085892922,
+        "A": 0.15314085080371062
+      },
+      "features": {
+        "elo_difference": 165.78746289169248,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 0.4
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.4453647650469672,
+        "D": 0.2520189407772886,
+        "A": 0.3026162941757443
+      },
+      "features": {
+        "elo_difference": 41.732133889116994,
+        "last5_points_difference": -0.40000000000000013,
+        "last5_goal_difference": -1.2000000000000002
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.3216705437176516,
+        "D": 0.24963991388967288,
+        "A": 0.42868954239267554
+      },
+      "features": {
+        "elo_difference": -76.56597998386451,
+        "last5_points_difference": -0.40000000000000013,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.19399058116326098,
+        "D": 0.23306337765437776,
+        "A": 0.5729460411823613
+      },
+      "features": {
+        "elo_difference": -183.62006871761855,
+        "last5_points_difference": -1.6,
+        "last5_goal_difference": -2.0
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.37410737486036894,
+        "D": 0.2460927889551483,
+        "A": 0.3797998361844827
+      },
+      "features": {
+        "elo_difference": -45.79253538842568,
+        "last5_points_difference": 0.3999999999999999,
+        "last5_goal_difference": -0.4
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.44085531777227455,
+        "D": 0.2468173918189415,
+        "A": 0.3123272904087838
+      },
+      "features": {
+        "elo_difference": 9.543243808486977,
+        "last5_points_difference": -0.20000000000000018,
+        "last5_goal_difference": -0.4
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.48709216931568716,
+        "D": 0.23958509011111767,
+        "A": 0.2733227405731952
+      },
+      "features": {
+        "elo_difference": 45.78045387452971,
+        "last5_points_difference": 0.3999999999999999,
+        "last5_goal_difference": -0.2
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.5013737226244936,
+        "D": 0.23387279164572886,
+        "A": 0.2647534857297775
+      },
+      "features": {
+        "elo_difference": 37.252639263464516,
+        "last5_points_difference": 0.5999999999999999,
+        "last5_goal_difference": 0.4
+      }
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.6002122887031539,
+        "D": 0.21290332614840593,
+        "A": 0.18688438514844014
+      },
+      "features": {
+        "elo_difference": 114.29012371318436,
+        "last5_points_difference": 0.9999999999999999,
+        "last5_goal_difference": 0.7999999999999999
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.2808258042950464,
+        "D": 0.24547462508519005,
+        "A": 0.47369957061976353
+      },
+      "features": {
+        "elo_difference": -99.41124385510034,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": -1.4
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.11841844325766224,
+        "D": 0.20050783057411806,
+        "A": 0.6810737261682198
+      },
+      "features": {
+        "elo_difference": -275.4616793351588,
+        "last5_points_difference": -1.7999999999999998,
+        "last5_goal_difference": -2.6
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.2850700565194742,
+        "D": 0.24292284461985847,
+        "A": 0.4720070988606672
+      },
+      "features": {
+        "elo_difference": -117.78020759659603,
+        "last5_points_difference": -0.20000000000000007,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.23831665042254513,
+        "D": 0.2518839029028702,
+        "A": 0.5097994466745847
+      },
+      "features": {
+        "elo_difference": -93.94781511821247,
+        "last5_points_difference": -1.2000000000000002,
+        "last5_goal_difference": -3.0
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.19633607282828147,
+        "D": 0.2466254331583447,
+        "A": 0.5570384940133739
+      },
+      "features": {
+        "elo_difference": -108.79881134424045,
+        "last5_points_difference": -1.4,
+        "last5_goal_difference": -4.0
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.29648124437477796,
+        "D": 0.2507744196263762,
+        "A": 0.4527443359988458
+      },
+      "features": {
+        "elo_difference": -88.63019384303448,
+        "last5_points_difference": -0.7999999999999999,
+        "last5_goal_difference": -1.4
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.38020409736324273,
+        "D": 0.25084188997583945,
+        "A": 0.3689540126609179
+      },
+      "features": {
+        "elo_difference": -29.2448231161884,
+        "last5_points_difference": -0.20000000000000007,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.28673788864466215,
+        "D": 0.25758571740481506,
+        "A": 0.4556763939505227
+      },
+      "features": {
+        "elo_difference": -64.72109784024633,
+        "last5_points_difference": -1.2000000000000002,
+        "last5_goal_difference": -2.4
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.35670682889592636,
+        "D": 0.25131127496694117,
+        "A": 0.39198189613713236
+      },
+      "features": {
+        "elo_difference": -33.64778409774385,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": -1.2000000000000002
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.32595243116459455,
+        "D": 0.26022809229400684,
+        "A": 0.4138194765413986
+      },
+      "features": {
+        "elo_difference": -32.761672742943574,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -2.2
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.4950557853563138,
+        "D": 0.24626860162465417,
+        "A": 0.25867561301903186
+      },
+      "features": {
+        "elo_difference": 77.15726904865801,
+        "last5_points_difference": -0.6,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.2974862827358194,
+        "D": 0.2605187249784916,
+        "A": 0.44199499228568906
+      },
+      "features": {
+        "elo_difference": -46.89805995391748,
+        "last5_points_difference": -1.2000000000000002,
+        "last5_goal_difference": -2.6
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.19549779673642917,
+        "D": 0.2348006367137554,
+        "A": 0.5697015665498154
+      },
+      "features": {
+        "elo_difference": -165.19617382689898,
+        "last5_points_difference": -1.2000000000000002,
+        "last5_goal_difference": -2.4
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.1073257596586037,
+        "D": 0.19955013926389795,
+        "A": 0.6931241010774983
+      },
+      "features": {
+        "elo_difference": -272.250262560653,
+        "last5_points_difference": -2.4,
+        "last5_goal_difference": -3.4000000000000004
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.2359649574804003,
+        "D": 0.24021758825827752,
+        "A": 0.5238174542613221
+      },
+      "features": {
+        "elo_difference": -134.42272923146015,
+        "last5_points_difference": -0.4,
+        "last5_goal_difference": -1.8
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.29277762992783446,
+        "D": 0.25367182755938616,
+        "A": 0.4535505425127793
+      },
+      "features": {
+        "elo_difference": -79.0869500345475,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -1.8
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.3346506285824674,
+        "D": 0.25473871685255123,
+        "A": 0.4106106545649814
+      },
+      "features": {
+        "elo_difference": -42.849739968504764,
+        "last5_points_difference": -0.4,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.347638324243669,
+        "D": 0.2509576569817139,
+        "A": 0.40140401877461707
+      },
+      "features": {
+        "elo_difference": -51.37755457956996,
+        "last5_points_difference": -0.20000000000000007,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.4484738064314669,
+        "D": 0.24618938206900529,
+        "A": 0.30533681149952785
+      },
+      "features": {
+        "elo_difference": 25.65992987014988,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": -0.6000000000000001
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.34036083759297403,
+        "D": 0.24646612861239234,
+        "A": 0.41317303379463366
+      },
+      "features": {
+        "elo_difference": -70.16642073891194,
+        "last5_points_difference": 0.20000000000000007,
+        "last5_goal_difference": -0.6
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.15286453844960754,
+        "D": 0.21442074747347956,
+        "A": 0.6327147140769128
+      },
+      "features": {
+        "elo_difference": -246.2168562189704,
+        "last5_points_difference": -1.5999999999999999,
+        "last5_goal_difference": -1.8
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.34512325827716805,
+        "D": 0.24363464752711098,
+        "A": 0.41124209419572105
+      },
+      "features": {
+        "elo_difference": -88.53538448040763,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": 0.0
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.2928217367453968,
+        "D": 0.25638782942687594,
+        "A": 0.45079043382772715
+      },
+      "features": {
+        "elo_difference": -64.70299200202408,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -2.2
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.24495413587904744,
+        "D": 0.2549004507540315,
+        "A": 0.500145413366921
+      },
+      "features": {
+        "elo_difference": -79.55398822805205,
+        "last5_points_difference": -1.2,
+        "last5_goal_difference": -3.2
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.357185723061138,
+        "D": 0.25028116417796553,
+        "A": 0.3925331127608965
+      },
+      "features": {
+        "elo_difference": -59.38537072684608,
+        "last5_points_difference": -0.5999999999999999,
+        "last5_goal_difference": -0.6
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.5114159890344198,
+        "D": 0.23155475549064403,
+        "A": 0.25702925547493627
+      },
+      "features": {
+        "elo_difference": 29.2448231161884,
+        "last5_points_difference": 0.20000000000000007,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.34627789080099863,
+        "D": 0.2576970961752453,
+        "A": 0.39602501302375603
+      },
+      "features": {
+        "elo_difference": -35.47627472405793,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.4211464562346354,
+        "D": 0.2457999363545614,
+        "A": 0.33305360741080325
+      },
+      "features": {
+        "elo_difference": -4.402960981555452,
+        "last5_points_difference": 0.4,
+        "last5_goal_difference": -0.4
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.3883446571063176,
+        "D": 0.2568415921679295,
+        "A": 0.35481375072575283
+      },
+      "features": {
+        "elo_difference": -3.5168496267551745,
+        "last5_points_difference": -0.8,
+        "last5_goal_difference": -1.4
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.5592419262238919,
+        "D": 0.23046378636609152,
+        "A": 0.21029428741001652
+      },
+      "features": {
+        "elo_difference": 106.40209216484641,
+        "last5_points_difference": -0.3999999999999999,
+        "last5_goal_difference": -0.19999999999999996
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.35781824122407613,
+        "D": 0.25958676211762766,
+        "A": 0.3825949966582961
+      },
+      "features": {
+        "elo_difference": -17.653236837729082,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -1.8
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.24437201975268064,
+        "D": 0.2431402993188569,
+        "A": 0.5124876809284625
+      },
+      "features": {
+        "elo_difference": -135.95135071071059,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.13912235106078846,
+        "D": 0.21428562498547374,
+        "A": 0.6465920239537378
+      },
+      "features": {
+        "elo_difference": -243.00543944446463,
+        "last5_points_difference": -2.2,
+        "last5_goal_difference": -2.6
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.29062068160457394,
+        "D": 0.24509354488755963,
+        "A": 0.4642857735078664
+      },
+      "features": {
+        "elo_difference": -105.17790611527175,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.35303136651560846,
+        "D": 0.2533936377866821,
+        "A": 0.3935749956977094
+      },
+      "features": {
+        "elo_difference": -49.8421269183591,
+        "last5_points_difference": -0.8,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.3978349938719363,
+        "D": 0.2508732516146242,
+        "A": 0.3512917545134394
+      },
+      "features": {
+        "elo_difference": -13.604916852316364,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.4116941245382002,
+        "D": 0.24620424571516622,
+        "A": 0.3421016297466335
+      },
+      "features": {
+        "elo_difference": -22.13273146338156,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": -0.19999999999999996
+      }
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.5142110390867328,
+        "D": 0.23384155862765826,
+        "A": 0.25194740228560897
+      },
+      "features": {
+        "elo_difference": 54.90475298633828,
+        "last5_points_difference": 0.4,
+        "last5_goal_difference": 0.19999999999999996
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.43992990280985556,
+        "D": 0.23396328920822587,
+        "A": 0.3261068079819185
+      },
+      "features": {
+        "elo_difference": -34.69014601485401,
+        "last5_points_difference": 1.2000000000000002,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.2194122913566132,
+        "D": 0.2260307806850945,
+        "A": 0.5545569279582924
+      },
+      "features": {
+        "elo_difference": -210.74058149491248,
+        "last5_points_difference": -0.5999999999999999,
+        "last5_goal_difference": -0.20000000000000007
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.44522013181940395,
+        "D": 0.23082677916352942,
+        "A": 0.3239530890170666
+      },
+      "features": {
+        "elo_difference": -53.0591097563497,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.3871312100013441,
+        "D": 0.24894238980602545,
+        "A": 0.36392640019263045
+      },
+      "features": {
+        "elo_difference": -29.226717277966145,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": -0.6
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.33211105829065285,
+        "D": 0.2538140969137745,
+        "A": 0.41407484479557255
+      },
+      "features": {
+        "elo_difference": -44.07771350399412,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.45752343811703083,
+        "D": 0.23544745363202868,
+        "A": 0.3070291082509404
+      },
+      "features": {
+        "elo_difference": -23.909096002788147,
+        "last5_points_difference": 0.40000000000000013,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.6099706998875376,
+        "D": 0.2028312900146868,
+        "A": 0.18719801009777562
+      },
+      "features": {
+        "elo_difference": 64.72109784024633,
+        "last5_points_difference": 1.2000000000000002,
+        "last5_goal_difference": 2.4
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.5470913610042079,
+        "D": 0.21960274784476094,
+        "A": 0.2333058911510312
+      },
+      "features": {
+        "elo_difference": 35.47627472405793,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.5231353694998818,
+        "D": 0.22423803306591267,
+        "A": 0.2526265974342054
+      },
+      "features": {
+        "elo_difference": 31.073313742502478,
+        "last5_points_difference": 1.4,
+        "last5_goal_difference": 1.2
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.48932215144783936,
+        "D": 0.23767826660164593,
+        "A": 0.27299958195051477
+      },
+      "features": {
+        "elo_difference": 31.959425097302756,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 0.19999999999999996
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.6526234045268634,
+        "D": 0.19752050636074237,
+        "A": 0.1498560891123943
+      },
+      "features": {
+        "elo_difference": 141.87836688890434,
+        "last5_points_difference": 0.6000000000000001,
+        "last5_goal_difference": 1.4
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.45751425837153004,
+        "D": 0.24376495768074732,
+        "A": 0.2987207839477226
+      },
+      "features": {
+        "elo_difference": 17.823037886328848,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": -0.20000000000000007
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.3320792915256981,
+        "D": 0.24265756676256695,
+        "A": 0.42526314171173496
+      },
+      "features": {
+        "elo_difference": -100.47507598665266,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": 0.0
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.20123795303469347,
+        "D": 0.22764210703997056,
+        "A": 0.571119939925336
+      },
+      "features": {
+        "elo_difference": -207.5291647204067,
+        "last5_points_difference": -1.2,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.38537018819518615,
+        "D": 0.23868770418128218,
+        "A": 0.37594210762353153
+      },
+      "features": {
+        "elo_difference": -69.70163139121382,
+        "last5_points_difference": 0.8,
+        "last5_goal_difference": 0.6
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.45291697036655965,
+        "D": 0.23875230995981436,
+        "A": 0.30833071967362596
+      },
+      "features": {
+        "elo_difference": -14.36585219430117,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 0.6
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.4994197794377923,
+        "D": 0.23129364052459733,
+        "A": 0.2692865800376103
+      },
+      "features": {
+        "elo_difference": 21.871357871741566,
+        "last5_points_difference": 0.8,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.5137105392151576,
+        "D": 0.22562432529499088,
+        "A": 0.2606651354898515
+      },
+      "features": {
+        "elo_difference": 13.34354326067637,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 1.4
+      }
+    },
+    {
+      "home": "Everton FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.6123028804684519,
+        "D": 0.20449993750927029,
+        "A": 0.18319718202227764
+      },
+      "features": {
+        "elo_difference": 90.38102771039621,
+        "last5_points_difference": 1.4,
+        "last5_goal_difference": 1.7999999999999998
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.3636222735766028,
+        "D": 0.2465760319252752,
+        "A": 0.3898016944981221
+      },
+      "features": {
+        "elo_difference": -65.76345975735649,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -0.19999999999999996
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.16754174222935073,
+        "D": 0.22007251429905628,
+        "A": 0.612385743471593
+      },
+      "features": {
+        "elo_difference": -241.81389523741495,
+        "last5_points_difference": -2.0,
+        "last5_goal_difference": -1.4
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.3685504292230474,
+        "D": 0.2436376853695131,
+        "A": 0.38781188540743944
+      },
+      "features": {
+        "elo_difference": -84.13242349885218,
+        "last5_points_difference": -0.4,
+        "last5_goal_difference": 0.4
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.314523937586221,
+        "D": 0.2578876349053627,
+        "A": 0.4275884275084163
+      },
+      "features": {
+        "elo_difference": -60.30003102046862,
+        "last5_points_difference": -1.4,
+        "last5_goal_difference": -1.7999999999999998
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.26472259484154176,
+        "D": 0.2579642715806655,
+        "A": 0.4773131335777927
+      },
+      "features": {
+        "elo_difference": -75.1510272464966,
+        "last5_points_difference": -1.6,
+        "last5_goal_difference": -2.8000000000000003
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.38071412356097784,
+        "D": 0.2498134314789626,
+        "A": 0.3694724449600596
+      },
+      "features": {
+        "elo_difference": -54.982409745290624,
+        "last5_points_difference": -0.9999999999999999,
+        "last5_goal_difference": -0.19999999999999996
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.5353838814406374,
+        "D": 0.22700081501720867,
+        "A": 0.2376153035421539
+      },
+      "features": {
+        "elo_difference": 33.64778409774385,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": 1.2000000000000002
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.46980809336662543,
+        "D": 0.2404554101334865,
+        "A": 0.28973649649988814
+      },
+      "features": {
+        "elo_difference": 4.402960981555452,
+        "last5_points_difference": -0.4,
+        "last5_goal_difference": 0.4
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.3694341262744208,
+        "D": 0.2574568750726016,
+        "A": 0.3731089986529775
+      },
+      "features": {
+        "elo_difference": -31.073313742502478,
+        "last5_points_difference": -1.4,
+        "last5_goal_difference": -1.2
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.4121712722851568,
+        "D": 0.25527510266881026,
+        "A": 0.3325536250460328
+      },
+      "features": {
+        "elo_difference": 0.8861113548002777,
+        "last5_points_difference": -1.2000000000000002,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.5820793227395381,
+        "D": 0.2246300551046135,
+        "A": 0.19329062215584833
+      },
+      "features": {
+        "elo_difference": 110.80505314640186,
+        "last5_points_difference": -0.7999999999999999,
+        "last5_goal_difference": 0.20000000000000007
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.3811565169693285,
+        "D": 0.2589441691440541,
+        "A": 0.35989931388661744
+      },
+      "features": {
+        "elo_difference": -13.25027585617363,
+        "last5_points_difference": -1.4,
+        "last5_goal_difference": -1.4
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.2642921878147846,
+        "D": 0.2462478891789668,
+        "A": 0.48945992300624863
+      },
+      "features": {
+        "elo_difference": -131.54838972915513,
+        "last5_points_difference": -1.4,
+        "last5_goal_difference": -1.2
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.1527503040243001,
+        "D": 0.22032355718063618,
+        "A": 0.6269261387950638
+      },
+      "features": {
+        "elo_difference": -238.60247846290918,
+        "last5_points_difference": -2.6,
+        "last5_goal_difference": -2.2
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.31244839246506595,
+        "D": 0.24675523350347375,
+        "A": 0.44079637403146027
+      },
+      "features": {
+        "elo_difference": -100.7749451337163,
+        "last5_points_difference": -0.6,
+        "last5_goal_difference": -0.6
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.3764143495851579,
+        "D": 0.25300628252307056,
+        "A": 0.3705793678917715
+      },
+      "features": {
+        "elo_difference": -45.43916593680365,
+        "last5_points_difference": -1.2000000000000002,
+        "last5_goal_difference": -0.6
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.42188964854887795,
+        "D": 0.24913398160689196,
+        "A": 0.32897636984423007
+      },
+      "features": {
+        "elo_difference": -9.201955870760912,
+        "last5_points_difference": -0.6,
+        "last5_goal_difference": -0.39999999999999997
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.4359528206205211,
+        "D": 0.2441423285937709,
+        "A": 0.31990485078570785
+      },
+      "features": {
+        "elo_difference": -17.729770481826108,
+        "last5_points_difference": -0.4,
+        "last5_goal_difference": 0.20000000000000007
+      }
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.5380571115978068,
+        "D": 0.2291349824887706,
+        "A": 0.2328079059134226
+      },
+      "features": {
+        "elo_difference": 59.30771396789373,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": 0.6
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.39583714269072867,
+        "D": 0.23687406927548735,
+        "A": 0.367288788033784
+      },
+      "features": {
+        "elo_difference": -66.64957111215676,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.18786773746698873,
+        "D": 0.21776876066044618,
+        "A": 0.594363501872565
+      },
+      "features": {
+        "elo_difference": -242.70000659221523,
+        "last5_points_difference": -0.7999999999999998,
+        "last5_goal_difference": -0.4
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.4009344247843154,
+        "D": 0.23389529571459342,
+        "A": 0.36517027950109116
+      },
+      "features": {
+        "elo_difference": -85.01853485365245,
+        "last5_points_difference": 0.8,
+        "last5_goal_difference": 1.4
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.34479469944926505,
+        "D": 0.24948129656535448,
+        "A": 0.4057240039853805
+      },
+      "features": {
+        "elo_difference": -61.1861423752689,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -0.7999999999999999
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.29234560260809017,
+        "D": 0.25140025315130715,
+        "A": 0.45625414424060273
+      },
+      "features": {
+        "elo_difference": -76.03713860129687,
+        "last5_points_difference": -0.3999999999999999,
+        "last5_goal_difference": -1.8000000000000003
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.41338456772152943,
+        "D": 0.23937106539350578,
+        "A": 0.3472443668849649
+      },
+      "features": {
+        "elo_difference": -55.8685211000909,
+        "last5_points_difference": 0.20000000000000018,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.5687246685695583,
+        "D": 0.2127966502838055,
+        "A": 0.2184786811466363
+      },
+      "features": {
+        "elo_difference": 32.761672742943574,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 2.2
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.5036601907770146,
+        "D": 0.2274847463282865,
+        "A": 0.26885506289469874
+      },
+      "features": {
+        "elo_difference": 3.5168496267551745,
+        "last5_points_difference": 0.8,
+        "last5_goal_difference": 1.4
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.40174172055192847,
+        "D": 0.24706715516479735,
+        "A": 0.3511911242832742
+      },
+      "features": {
+        "elo_difference": -31.959425097302756,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -0.19999999999999996
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.47920416179447434,
+        "D": 0.23112797525489637,
+        "A": 0.28966786295062935
+      },
+      "features": {
+        "elo_difference": -0.8861113548002777,
+        "last5_points_difference": 1.2000000000000002,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.6142579600378721,
+        "D": 0.20918815095382506,
+        "A": 0.17655388900830274
+      },
+      "features": {
+        "elo_difference": 109.91894179160158,
+        "last5_points_difference": 0.40000000000000013,
+        "last5_goal_difference": 1.2000000000000002
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.41376883577181844,
+        "D": 0.24806252513395388,
+        "A": 0.33816863909422773
+      },
+      "features": {
+        "elo_difference": -14.136387210973908,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -0.4
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.29195281827894776,
+        "D": 0.24004986097202574,
+        "A": 0.4679973207490265
+      },
+      "features": {
+        "elo_difference": -132.4345010839554,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -0.19999999999999996
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.17166377354910922,
+        "D": 0.21850335160194953,
+        "A": 0.6098328748489413
+      },
+      "features": {
+        "elo_difference": -239.48858981770945,
+        "last5_points_difference": -1.4,
+        "last5_goal_difference": -1.2000000000000002
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.34269494421590596,
+        "D": 0.23883412067531087,
+        "A": 0.4184709351087832
+      },
+      "features": {
+        "elo_difference": -101.66105648851658,
+        "last5_points_difference": 0.6000000000000001,
+        "last5_goal_difference": 0.4
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.408948521410605,
+        "D": 0.24256848351200788,
+        "A": 0.34848299507738717
+      },
+      "features": {
+        "elo_difference": -46.325277291603925,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": 0.4
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.4553621895149578,
+        "D": 0.23729668009780447,
+        "A": 0.3073411303872376
+      },
+      "features": {
+        "elo_difference": -10.08806722556119,
+        "last5_points_difference": 0.6000000000000001,
+        "last5_goal_difference": 0.6000000000000001
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.4696255784833238,
+        "D": 0.2320897336270976,
+        "A": 0.2982846878895786
+      },
+      "features": {
+        "elo_difference": -18.615881836626386,
+        "last5_points_difference": 0.8,
+        "last5_goal_difference": 1.2000000000000002
+      }
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.5713243585038563,
+        "D": 0.21470707725496,
+        "A": 0.21396856424118357
+      },
+      "features": {
+        "elo_difference": 58.421602613093455,
+        "last5_points_difference": 1.2000000000000002,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.23725541275796913,
+        "D": 0.22785688515357247,
+        "A": 0.5348877020884584
+      },
+      "features": {
+        "elo_difference": -176.56851290375835,
+        "last5_points_difference": 0.6,
+        "last5_goal_difference": -0.4
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.09481103912977505,
+        "D": 0.17637918439702854,
+        "A": 0.7288097764731964
+      },
+      "features": {
+        "elo_difference": -352.6189483838168,
+        "last5_points_difference": -1.2,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.24100841927833205,
+        "D": 0.22564483836470298,
+        "A": 0.533346742356965
+      },
+      "features": {
+        "elo_difference": -194.93747664525404,
+        "last5_points_difference": 0.3999999999999999,
+        "last5_goal_difference": 0.19999999999999996
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.19919065638253636,
+        "D": 0.23130841011214573,
+        "A": 0.5695009335053178
+      },
+      "features": {
+        "elo_difference": -171.10508416687048,
+        "last5_points_difference": -0.6000000000000001,
+        "last5_goal_difference": -2.0
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.16201972905485337,
+        "D": 0.22360530128939876,
+        "A": 0.6143749696557479
+      },
+      "features": {
+        "elo_difference": -185.95608039289846,
+        "last5_points_difference": -0.8,
+        "last5_goal_difference": -3.0
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.25187125011580064,
+        "D": 0.23406745865340425,
+        "A": 0.514061291230795
+      },
+      "features": {
+        "elo_difference": -165.78746289169248,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -0.4
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.39465151581438673,
+        "D": 0.2369853749862811,
+        "A": 0.3683631091993321
+      },
+      "features": {
+        "elo_difference": -77.15726904865801,
+        "last5_points_difference": 0.6,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.3309223138744096,
+        "D": 0.23987542476579554,
+        "A": 0.4292022613597947
+      },
+      "features": {
+        "elo_difference": -106.40209216484641,
+        "last5_points_difference": 0.3999999999999999,
+        "last5_goal_difference": 0.19999999999999996
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.2432510997246992,
+        "D": 0.24008661079703292,
+        "A": 0.5166622894782679
+      },
+      "features": {
+        "elo_difference": -141.87836688890434,
+        "last5_points_difference": -0.6000000000000001,
+        "last5_goal_difference": -1.4
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.3083782407776688,
+        "D": 0.23870455661684487,
+        "A": 0.4529172026054863
+      },
+      "features": {
+        "elo_difference": -110.80505314640186,
+        "last5_points_difference": 0.7999999999999999,
+        "last5_goal_difference": -0.20000000000000007
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.27980005745669373,
+        "D": 0.24542804368841403,
+        "A": 0.4747718988548922
+      },
+      "features": {
+        "elo_difference": -109.91894179160158,
+        "last5_points_difference": -0.40000000000000013,
+        "last5_goal_difference": -1.2000000000000002
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.25329656061250394,
+        "D": 0.24371245514510181,
+        "A": 0.5029909842423942
+      },
+      "features": {
+        "elo_difference": -124.05532900257549,
+        "last5_points_difference": -0.6000000000000001,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.16091704086072187,
+        "D": 0.21234198535354812,
+        "A": 0.62674097378573
+      },
+      "features": {
+        "elo_difference": -242.353442875557,
+        "last5_points_difference": -0.6000000000000001,
+        "last5_goal_difference": -1.4
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.08565810393012994,
+        "D": 0.174981829915703,
+        "A": 0.7393600661541672
+      },
+      "features": {
+        "elo_difference": -349.40753160931104,
+        "last5_points_difference": -1.8,
+        "last5_goal_difference": -2.4000000000000004
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.1966389364447962,
+        "D": 0.21993950339213475,
+        "A": 0.583421560163069
+      },
+      "features": {
+        "elo_difference": -211.57999828011816,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.2486072032452511,
+        "D": 0.23665979709786145,
+        "A": 0.5147329996568876
+      },
+      "features": {
+        "elo_difference": -156.2442190832055,
+        "last5_points_difference": -0.40000000000000013,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.28766709890056663,
+        "D": 0.2405857710483189,
+        "A": 0.4717471300511145
+      },
+      "features": {
+        "elo_difference": -120.00700901716277,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": -0.6000000000000001
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.29972580012374844,
+        "D": 0.23772418349098057,
+        "A": 0.462550016385271
+      },
+      "features": {
+        "elo_difference": -128.53482362822797,
+        "last5_points_difference": 0.3999999999999999,
+        "last5_goal_difference": 0.0
+      }
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.39791691199465107,
+        "D": 0.23999437683629418,
+        "A": 0.3620887111690547
+      },
+      "features": {
+        "elo_difference": -51.49733917850813,
+        "last5_points_difference": 0.7999999999999999,
+        "last5_goal_difference": 0.3999999999999999
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.42764199019668236,
+        "D": 0.2332970644544478,
+        "A": 0.33906094534887
+      },
+      "features": {
+        "elo_difference": -52.513183901182856,
+        "last5_points_difference": 1.2000000000000002,
+        "last5_goal_difference": 1.2000000000000002
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.21007863491346637,
+        "D": 0.22200012318363754,
+        "A": 0.5679212419028961
+      },
+      "features": {
+        "elo_difference": -228.56361938124132,
+        "last5_points_difference": -0.5999999999999999,
+        "last5_goal_difference": 0.0
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.43288158771611,
+        "D": 0.2302211442686008,
+        "A": 0.33689726801528924
+      },
+      "features": {
+        "elo_difference": -70.88214764267855,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 1.8
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.37521699937935576,
+        "D": 0.24750721989505511,
+        "A": 0.3772757807255891
+      },
+      "features": {
+        "elo_difference": -47.04975516429499,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": -0.3999999999999999
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.32076593428046374,
+        "D": 0.25146951186071526,
+        "A": 0.42776455385882095
+      },
+      "features": {
+        "elo_difference": -61.90075139032297,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -1.4000000000000001
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.44530228674491906,
+        "D": 0.2350716591881933,
+        "A": 0.3196260540668876
+      },
+      "features": {
+        "elo_difference": -41.732133889116994,
+        "last5_points_difference": 0.40000000000000013,
+        "last5_goal_difference": 1.2000000000000002
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.5990307061831122,
+        "D": 0.20433358753015943,
+        "A": 0.19663570628672836
+      },
+      "features": {
+        "elo_difference": 46.89805995391748,
+        "last5_points_difference": 1.2000000000000002,
+        "last5_goal_difference": 2.6
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.5353643767800293,
+        "D": 0.22044085123883975,
+        "A": 0.24419477198113085
+      },
+      "features": {
+        "elo_difference": 17.653236837729082,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 1.8
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.433345977296958,
+        "D": 0.2429577758004665,
+        "A": 0.3236962469025754
+      },
+      "features": {
+        "elo_difference": -17.823037886328848,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": 0.20000000000000007
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.5111893874441292,
+        "D": 0.22477174487308502,
+        "A": 0.26403886768278584
+      },
+      "features": {
+        "elo_difference": 13.25027585617363,
+        "last5_points_difference": 1.4,
+        "last5_goal_difference": 1.4
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.47732517582288064,
+        "D": 0.23783383163193003,
+        "A": 0.28484099254518935
+      },
+      "features": {
+        "elo_difference": 14.136387210973908,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 0.4
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.6426451702830559,
+        "D": 0.19951956548209052,
+        "A": 0.1578352642348536
+      },
+      "features": {
+        "elo_difference": 124.05532900257549,
+        "last5_points_difference": 0.6000000000000001,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.3205832839063396,
+        "D": 0.24030212672850715,
+        "A": 0.43911458936515335
+      },
+      "features": {
+        "elo_difference": -118.2981138729815,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": 0.20000000000000007
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.1924573376636872,
+        "D": 0.22332733113492276,
+        "A": 0.5842153312013901
+      },
+      "features": {
+        "elo_difference": -225.35220260673555,
+        "last5_points_difference": -1.2,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.3733033378979002,
+        "D": 0.23718023873689897,
+        "A": 0.38951642336520076
+      },
+      "features": {
+        "elo_difference": -87.52466927754267,
+        "last5_points_difference": 0.8,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.44074342092234825,
+        "D": 0.23833044467084696,
+        "A": 0.3209261344068048
+      },
+      "features": {
+        "elo_difference": -32.18889008063002,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.4873764238238321,
+        "D": 0.23154060666801304,
+        "A": 0.2810829695081549
+      },
+      "features": {
+        "elo_difference": 4.048319985412718,
+        "last5_points_difference": 0.8,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.5016879669425716,
+        "D": 0.22602986511971104,
+        "A": 0.2722821679377174
+      },
+      "features": {
+        "elo_difference": -4.479494625652478,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.6014600999791502,
+        "D": 0.20606223017653694,
+        "A": 0.19247766984431275
+      },
+      "features": {
+        "elo_difference": 72.55798982406736,
+        "last5_points_difference": 1.4,
+        "last5_goal_difference": 2.0
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.5549317731272894,
+        "D": 0.2207410579188465,
+        "A": 0.22432716895386418
+      },
+      "features": {
+        "elo_difference": 65.78492997179865,
+        "last5_points_difference": 1.2000000000000002,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.3175765787993896,
+        "D": 0.24470023732841106,
+        "A": 0.4377231838721992
+      },
+      "features": {
+        "elo_difference": -110.26550550825982,
+        "last5_points_difference": -0.5999999999999999,
+        "last5_goal_difference": -0.20000000000000007
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.5603540063542654,
+        "D": 0.2172967204177293,
+        "A": 0.22234927322800538
+      },
+      "features": {
+        "elo_difference": 47.415966230302956,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.5015994605218606,
+        "D": 0.2412553887861657,
+        "A": 0.25714515069197363
+      },
+      "features": {
+        "elo_difference": 71.24835870868651,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": -0.6
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.4441382331755734,
+        "D": 0.2538807986817564,
+        "A": 0.30198096814267034
+      },
+      "features": {
+        "elo_difference": 56.39736248265854,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.5711448304034679,
+        "D": 0.21983973586636105,
+        "A": 0.20901543373017117
+      },
+      "features": {
+        "elo_difference": 76.56597998386451,
+        "last5_points_difference": 0.40000000000000013,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.7061750985396523,
+        "D": 0.17563767136479982,
+        "A": 0.11818723009554775
+      },
+      "features": {
+        "elo_difference": 165.19617382689898,
+        "last5_points_difference": 1.2000000000000002,
+        "last5_goal_difference": 2.4
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.652404918637363,
+        "D": 0.1958729356014528,
+        "A": 0.15172214576118412
+      },
+      "features": {
+        "elo_difference": 135.95135071071059,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.558770249621345,
+        "D": 0.22842514265999134,
+        "A": 0.21280460771866372
+      },
+      "features": {
+        "elo_difference": 100.47507598665266,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": 0.0
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.6313304210978014,
+        "D": 0.20240964377187956,
+        "A": 0.16625993513031914
+      },
+      "features": {
+        "elo_difference": 131.54838972915513,
+        "last5_points_difference": 1.4,
+        "last5_goal_difference": 1.2
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.5996790048508956,
+        "D": 0.21786764130990635,
+        "A": 0.18245335383919795
+      },
+      "features": {
+        "elo_difference": 132.4345010839554,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 0.19999999999999996
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.7398658713303294,
+        "D": 0.16748728125187956,
+        "A": 0.09264684741779099
+      },
+      "features": {
+        "elo_difference": 242.353442875557,
+        "last5_points_difference": 0.6000000000000001,
+        "last5_goal_difference": 1.4
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.5699372757761185,
+        "D": 0.22712921263469357,
+        "A": 0.20293351158918793
+      },
+      "features": {
+        "elo_difference": 118.2981138729815,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": -0.20000000000000007
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.29465597493136875,
+        "D": 0.24930859443162334,
+        "A": 0.4560354306370079
+      },
+      "features": {
+        "elo_difference": -107.05408873375404,
+        "last5_points_difference": -1.2,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.5011869788080365,
+        "D": 0.23218331304959072,
+        "A": 0.26662970814237275
+      },
+      "features": {
+        "elo_difference": 30.773444595438832,
+        "last5_points_difference": 0.8,
+        "last5_goal_difference": 0.6
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.5664017744443887,
+        "D": 0.2233227084761082,
+        "A": 0.2102755170795032
+      },
+      "features": {
+        "elo_difference": 86.10922379235149,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 0.6
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.6095906088788204,
+        "D": 0.21116187700298628,
+        "A": 0.1792475141181934
+      },
+      "features": {
+        "elo_difference": 122.34643385839422,
+        "last5_points_difference": 0.8,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.6229667488423548,
+        "D": 0.20464993166348688,
+        "A": 0.17238331949415833
+      },
+      "features": {
+        "elo_difference": 113.81861924732902,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 1.4
+      }
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.7077292783472853,
+        "D": 0.17679636527477255,
+        "A": 0.1154743563779422
+      },
+      "features": {
+        "elo_difference": 190.85610369704887,
+        "last5_points_difference": 1.4,
+        "last5_goal_difference": 1.7999999999999998
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.6947536011723537,
+        "D": 0.17851868276381086,
+        "A": 0.12672771606383543
+      },
+      "features": {
+        "elo_difference": 172.8390187055527,
+        "last5_points_difference": 2.4,
+        "last5_goal_difference": 2.0
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.4717708262741012,
+        "D": 0.23481527498617472,
+        "A": 0.2934138987397241
+      },
+      "features": {
+        "elo_difference": -3.2114167745057784,
+        "last5_points_difference": 0.6000000000000001,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.6995235212683835,
+        "D": 0.17522753491603166,
+        "A": 0.12524894381558477
+      },
+      "features": {
+        "elo_difference": 154.470054964057,
+        "last5_points_difference": 2.2,
+        "last5_goal_difference": 2.6
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.6485021344794498,
+        "D": 0.20148406800480761,
+        "A": 0.15001379751574245
+      },
+      "features": {
+        "elo_difference": 178.30244744244055,
+        "last5_points_difference": 1.2,
+        "last5_goal_difference": 0.40000000000000013
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.5966396007779092,
+        "D": 0.22030944157844407,
+        "A": 0.18305095764364684
+      },
+      "features": {
+        "elo_difference": 163.45145121641258,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": -0.6000000000000001
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.7073282401166738,
+        "D": 0.17586939919117264,
+        "A": 0.11680236069215337
+      },
+      "features": {
+        "elo_difference": 183.62006871761855,
+        "last5_points_difference": 1.6,
+        "last5_goal_difference": 2.0
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.8089426277577347,
+        "D": 0.12996677177053353,
+        "A": 0.06109060047173168
+      },
+      "features": {
+        "elo_difference": 272.250262560653,
+        "last5_points_difference": 2.4,
+        "last5_goal_difference": 3.4000000000000004
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.7698958325136959,
+        "D": 0.14931330665113715,
+        "A": 0.08079086083516697
+      },
+      "features": {
+        "elo_difference": 243.00543944446463,
+        "last5_points_difference": 2.2,
+        "last5_goal_difference": 2.6
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.696417988356359,
+        "D": 0.1839034806502869,
+        "A": 0.119678530993354
+      },
+      "features": {
+        "elo_difference": 207.5291647204067,
+        "last5_points_difference": 1.2,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.7541861015188831,
+        "D": 0.1561932809358455,
+        "A": 0.08962061754527137
+      },
+      "features": {
+        "elo_difference": 238.60247846290918,
+        "last5_points_difference": 2.6,
+        "last5_goal_difference": 2.2
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.7288780991943691,
+        "D": 0.17105592723477897,
+        "A": 0.10006597357085205
+      },
+      "features": {
+        "elo_difference": 239.48858981770945,
+        "last5_points_difference": 1.4,
+        "last5_goal_difference": 1.2000000000000002
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.831438915042822,
+        "D": 0.12158178770292692,
+        "A": 0.04697929725425106
+      },
+      "features": {
+        "elo_difference": 349.40753160931104,
+        "last5_points_difference": 1.8,
+        "last5_goal_difference": 2.4000000000000004
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.7051717931285806,
+        "D": 0.18153075098419943,
+        "A": 0.11329745588722
+      },
+      "features": {
+        "elo_difference": 225.35220260673555,
+        "last5_points_difference": 1.2,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.5994568374206669,
+        "D": 0.21164041001101727,
+        "A": 0.18890275256831582
+      },
+      "features": {
+        "elo_difference": 107.05408873375404,
+        "last5_points_difference": 1.2,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.6496427822680085,
+        "D": 0.1944084695214639,
+        "A": 0.15594874821052757
+      },
+      "features": {
+        "elo_difference": 137.82753332919287,
+        "last5_points_difference": 2.0,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.7031301531214729,
+        "D": 0.17908258007351574,
+        "A": 0.1177872668050114
+      },
+      "features": {
+        "elo_difference": 193.16331252610553,
+        "last5_points_difference": 1.4,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.737221436315838,
+        "D": 0.16496223789533848,
+        "A": 0.09781632578882353
+      },
+      "features": {
+        "elo_difference": 229.40052259214826,
+        "last5_points_difference": 2.0,
+        "last5_goal_difference": 1.8
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.7479057750395819,
+        "D": 0.1587095144505358,
+        "A": 0.0933847105098824
+      },
+      "features": {
+        "elo_difference": 220.87270798108307,
+        "last5_points_difference": 2.2,
+        "last5_goal_difference": 2.4000000000000004
+      }
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.8097225874177778,
+        "D": 0.1306627405155127,
+        "A": 0.05961467206670941
+      },
+      "features": {
+        "elo_difference": 297.9101924308029,
+        "last5_points_difference": 2.6,
+        "last5_goal_difference": 2.8
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.5000121661179512,
+        "D": 0.23465197406442434,
+        "A": 0.26533585981762453
+      },
+      "features": {
+        "elo_difference": 35.011485376359815,
+        "last5_points_difference": 0.4,
+        "last5_goal_difference": 0.4
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.2689326572665743,
+        "D": 0.24447225601128308,
+        "A": 0.4865950867221426
+      },
+      "features": {
+        "elo_difference": -141.03895010369865,
+        "last5_points_difference": -1.4,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.5054614975307266,
+        "D": 0.23124847773012214,
+        "A": 0.26329002473915136
+      },
+      "features": {
+        "elo_difference": 16.642521634864124,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.4463472525555765,
+        "D": 0.2532753594002983,
+        "A": 0.3003773880441252
+      },
+      "features": {
+        "elo_difference": 40.47491411324768,
+        "last5_points_difference": -0.8,
+        "last5_goal_difference": -1.2
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.38956813291061543,
+        "D": 0.2627212680892048,
+        "A": 0.34771059900017975
+      },
+      "features": {
+        "elo_difference": 25.623917887219704,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -2.2
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.5169263990342337,
+        "D": 0.23474090123555186,
+        "A": 0.24833269973021452
+      },
+      "features": {
+        "elo_difference": 45.79253538842568,
+        "last5_points_difference": -0.3999999999999999,
+        "last5_goal_difference": 0.4
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.6608812285127026,
+        "D": 0.1939227674151187,
+        "A": 0.1451960040721788
+      },
+      "features": {
+        "elo_difference": 134.42272923146015,
+        "last5_points_difference": 0.4,
+        "last5_goal_difference": 1.8
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.6025941532341325,
+        "D": 0.21344315492141852,
+        "A": 0.18396269184444897
+      },
+      "features": {
+        "elo_difference": 105.17790611527175,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.5044807562403624,
+        "D": 0.24330741610942072,
+        "A": 0.2522118276502168
+      },
+      "features": {
+        "elo_difference": 69.70163139121382,
+        "last5_points_difference": -0.8,
+        "last5_goal_difference": -0.6
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.5800632659095112,
+        "D": 0.21940673757980012,
+        "A": 0.20052999651068876
+      },
+      "features": {
+        "elo_difference": 100.7749451337163,
+        "last5_points_difference": 0.6,
+        "last5_goal_difference": 0.6
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.5470400433553951,
+        "D": 0.23447314991814455,
+        "A": 0.2184868067264602
+      },
+      "features": {
+        "elo_difference": 101.66105648851658,
+        "last5_points_difference": -0.6000000000000001,
+        "last5_goal_difference": -0.4
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.6985908561398577,
+        "D": 0.18657431149870485,
+        "A": 0.11483483236143738
+      },
+      "features": {
+        "elo_difference": 211.57999828011816,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.5161097631718232,
+        "D": 0.24265437182833505,
+        "A": 0.24123586499984165
+      },
+      "features": {
+        "elo_difference": 87.52466927754267,
+        "last5_points_difference": -0.8,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.39038588419371206,
+        "D": 0.25172453971192105,
+        "A": 0.3578895760943669
+      },
+      "features": {
+        "elo_difference": -30.773444595438832,
+        "last5_points_difference": -0.8,
+        "last5_goal_difference": -0.6
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.24814538064992447,
+        "D": 0.24770131129262807,
+        "A": 0.5041533080574474
+      },
+      "features": {
+        "elo_difference": -137.82753332919287,
+        "last5_points_difference": -2.0,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.5121606854075397,
+        "D": 0.23823997320499515,
+        "A": 0.24959934138746523
+      },
+      "features": {
+        "elo_difference": 55.335779196912654,
+        "last5_points_difference": -0.6000000000000001,
+        "last5_goal_difference": 0.0
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.5572039762817144,
+        "D": 0.22771496121193877,
+        "A": 0.21508106250634687
+      },
+      "features": {
+        "elo_difference": 91.57298926295539,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": 0.2
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.5711624920374051,
+        "D": 0.22136376339343664,
+        "A": 0.20747374456915824
+      },
+      "features": {
+        "elo_difference": 83.04517465189019,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.6627327117796186,
+        "D": 0.19531908881272064,
+        "A": 0.14194819940766082
+      },
+      "features": {
+        "elo_difference": 160.08265910161003,
+        "last5_points_difference": 0.6,
+        "last5_goal_difference": 1.2
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.43255754114440914,
+        "D": 0.238512130667412,
+        "A": 0.32893032818817897
+      },
+      "features": {
+        "elo_difference": -20.32429382055284,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 0.4
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.21455122164912013,
+        "D": 0.22916061153385242,
+        "A": 0.5562881668170275
+      },
+      "features": {
+        "elo_difference": -196.3747293006113,
+        "last5_points_difference": -0.7999999999999998,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.43783279614411263,
+        "D": 0.23535424502284666,
+        "A": 0.32681295883304073
+      },
+      "features": {
+        "elo_difference": -38.69325756204853,
+        "last5_points_difference": 0.8,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.38007221736524627,
+        "D": 0.25340147739539554,
+        "A": 0.3665263052393582
+      },
+      "features": {
+        "elo_difference": -14.860865083664976,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -1.2
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.32558361377377143,
+        "D": 0.2579866841288664,
+        "A": 0.41642970209736224
+      },
+      "features": {
+        "elo_difference": -29.71186130969295,
+        "last5_points_difference": -0.3999999999999999,
+        "last5_goal_difference": -2.2
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.4500502856765448,
+        "D": 0.24012868419262293,
+        "A": 0.3098210301308323
+      },
+      "features": {
+        "elo_difference": -9.543243808486977,
+        "last5_points_difference": 0.20000000000000018,
+        "last5_goal_difference": 0.4
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.602555216185032,
+        "D": 0.2077424158462445,
+        "A": 0.1897023679687235
+      },
+      "features": {
+        "elo_difference": 79.0869500345475,
+        "last5_points_difference": 1.0,
+        "last5_goal_difference": 1.8
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.5394760743550735,
+        "D": 0.22451866450517136,
+        "A": 0.23600526113975503
+      },
+      "features": {
+        "elo_difference": 49.8421269183591,
+        "last5_points_difference": 0.8,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.4380027119487812,
+        "D": 0.24820497674844783,
+        "A": 0.313792311302771
+      },
+      "features": {
+        "elo_difference": 14.36585219430117,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -0.6
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.5155129085372591,
+        "D": 0.2291063279041197,
+        "A": 0.2553807635586212
+      },
+      "features": {
+        "elo_difference": 45.43916593680365,
+        "last5_points_difference": 1.2000000000000002,
+        "last5_goal_difference": 0.6
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.48170749423500503,
+        "D": 0.24259416260248826,
+        "A": 0.2756983431625067
+      },
+      "features": {
+        "elo_difference": 46.325277291603925,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": -0.4
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.6454294931768444,
+        "D": 0.2025352876835559,
+        "A": 0.1520352191395998
+      },
+      "features": {
+        "elo_difference": 156.2442190832055,
+        "last5_points_difference": 0.40000000000000013,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.4500007691405883,
+        "D": 0.2485891934683722,
+        "A": 0.30141003739103944
+      },
+      "features": {
+        "elo_difference": 32.18889008063002,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.3255912674088666,
+        "D": 0.2466761386032499,
+        "A": 0.4277325939878835
+      },
+      "features": {
+        "elo_difference": -86.10922379235149,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -0.6
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.19668578065193898,
+        "D": 0.23068428936365723,
+        "A": 0.5726299299844038
+      },
+      "features": {
+        "elo_difference": -193.16331252610553,
+        "last5_points_difference": -1.4,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.37836817706622117,
+        "D": 0.24297908001072638,
+        "A": 0.37865274292305245
+      },
+      "features": {
+        "elo_difference": -55.335779196912654,
+        "last5_points_difference": 0.6000000000000001,
+        "last5_goal_difference": 0.0
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.49180826390492727,
+        "D": 0.2361544447227855,
+        "A": 0.27203729137228716
+      },
+      "features": {
+        "elo_difference": 36.237210066042735,
+        "last5_points_difference": 0.6000000000000001,
+        "last5_goal_difference": 0.2
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.5060963195855006,
+        "D": 0.23046393479090346,
+        "A": 0.263439745623596
+      },
+      "features": {
+        "elo_difference": 27.70939545497754,
+        "last5_points_difference": 0.8,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.604884130795375,
+        "D": 0.2094601531004116,
+        "A": 0.18565571610421355
+      },
+      "features": {
+        "elo_difference": 104.74687990469738,
+        "last5_points_difference": 1.2000000000000002,
+        "last5_goal_difference": 1.2
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.3864427706266804,
+        "D": 0.24253968350399496,
+        "A": 0.3710175458693246
+      },
+      "features": {
+        "elo_difference": -56.561503886595574,
+        "last5_points_difference": 0.4,
+        "last5_goal_difference": 0.2
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.18217321587861063,
+        "D": 0.2214749135768291,
+        "A": 0.5963518705445602
+      },
+      "features": {
+        "elo_difference": -232.61193936665404,
+        "last5_points_difference": -1.4,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.3915027543452813,
+        "D": 0.23954085942127867,
+        "A": 0.3689563862334401
+      },
+      "features": {
+        "elo_difference": -74.93046762809126,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.33597231542286227,
+        "D": 0.2549632260307476,
+        "A": 0.4090644585463901
+      },
+      "features": {
+        "elo_difference": -51.09807514970771,
+        "last5_points_difference": -0.8,
+        "last5_goal_difference": -1.4
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.2843533507213521,
+        "D": 0.2564626566418303,
+        "A": 0.4591839926368176
+      },
+      "features": {
+        "elo_difference": -65.94907137573568,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -2.4000000000000004
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.4037999612618121,
+        "D": 0.2452337885631792,
+        "A": 0.3509662501750087
+      },
+      "features": {
+        "elo_difference": -45.78045387452971,
+        "last5_points_difference": -0.3999999999999999,
+        "last5_goal_difference": 0.2
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.5586852944459603,
+        "D": 0.21924343746279584,
+        "A": 0.22207126809124386
+      },
+      "features": {
+        "elo_difference": 42.849739968504764,
+        "last5_points_difference": 0.4,
+        "last5_goal_difference": 1.6
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.4935739754054387,
+        "D": 0.23381025173790662,
+        "A": 0.27261577285665467
+      },
+      "features": {
+        "elo_difference": 13.604916852316364,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 0.8
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.3922306542823792,
+        "D": 0.252991688337201,
+        "A": 0.3547776573804199
+      },
+      "features": {
+        "elo_difference": -21.871357871741566,
+        "last5_points_difference": -0.8,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.4691937836453722,
+        "D": 0.23734540305272783,
+        "A": 0.29346081330190005
+      },
+      "features": {
+        "elo_difference": 9.201955870760912,
+        "last5_points_difference": 0.6,
+        "last5_goal_difference": 0.39999999999999997
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.4355719139698688,
+        "D": 0.24968235216756746,
+        "A": 0.31474573386256366
+      },
+      "features": {
+        "elo_difference": 10.08806722556119,
+        "last5_points_difference": -0.6000000000000001,
+        "last5_goal_difference": -0.6000000000000001
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.6043833316152573,
+        "D": 0.21587154903173914,
+        "A": 0.1797451193530036
+      },
+      "features": {
+        "elo_difference": 120.00700901716277,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": 0.6000000000000001
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.40413220426862395,
+        "D": 0.25411101098307715,
+        "A": 0.34175678474829885
+      },
+      "features": {
+        "elo_difference": -4.048319985412718,
+        "last5_points_difference": -0.8,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.28401175163300646,
+        "D": 0.24491858333112151,
+        "A": 0.471069665035872
+      },
+      "features": {
+        "elo_difference": -122.34643385839422,
+        "last5_points_difference": -0.8,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.16636801218415956,
+        "D": 0.22209864910363564,
+        "A": 0.6115333387122048
+      },
+      "features": {
+        "elo_difference": -229.40052259214826,
+        "last5_points_difference": -2.0,
+        "last5_goal_difference": -1.8
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.33395142622047286,
+        "D": 0.24410047160463455,
+        "A": 0.4219481021748926
+      },
+      "features": {
+        "elo_difference": -91.57298926295539,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": -0.2
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.3993891102770374,
+        "D": 0.24846120752176634,
+        "A": 0.35214968220119636
+      },
+      "features": {
+        "elo_difference": -36.237210066042735,
+        "last5_points_difference": -0.6000000000000001,
+        "last5_goal_difference": -0.2
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.45965956301062383,
+        "D": 0.23825231457684892,
+        "A": 0.3020881224125272
+      },
+      "features": {
+        "elo_difference": -8.527814611065196,
+        "last5_points_difference": 0.19999999999999996,
+        "last5_goal_difference": 0.6000000000000001
+      }
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.5612739914338467,
+        "D": 0.221225496799904,
+        "A": 0.21750051176624924
+      },
+      "features": {
+        "elo_difference": 68.50966983865464,
+        "last5_points_difference": 0.6,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.37285303113605006,
+        "D": 0.24675491163206775,
+        "A": 0.38039205723188224
+      },
+      "features": {
+        "elo_difference": -48.03368927553038,
+        "last5_points_difference": 0.20000000000000007,
+        "last5_goal_difference": -0.4
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.17359505134119424,
+        "D": 0.2225398880099855,
+        "A": 0.6038650606488203
+      },
+      "features": {
+        "elo_difference": -224.08412475558885,
+        "last5_points_difference": -1.5999999999999999,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.37784167780886957,
+        "D": 0.24377274696308113,
+        "A": 0.37838557522804933
+      },
+      "features": {
+        "elo_difference": -66.40265301702607,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": 0.19999999999999996
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.32320330231319494,
+        "D": 0.25863086437676686,
+        "A": 0.4181658333100381
+      },
+      "features": {
+        "elo_difference": -42.570260538642515,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -2.0
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.2727012029903285,
+        "D": 0.2593482661465511,
+        "A": 0.4679505308631204
+      },
+      "features": {
+        "elo_difference": -57.42125676467049,
+        "last5_points_difference": -1.2,
+        "last5_goal_difference": -3.0
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.3900172316621575,
+        "D": 0.2497631358859504,
+        "A": 0.36021963245189215
+      },
+      "features": {
+        "elo_difference": -37.252639263464516,
+        "last5_points_difference": -0.5999999999999999,
+        "last5_goal_difference": -0.4
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.5446072765528225,
+        "D": 0.22535817178905995,
+        "A": 0.23003455165811756
+      },
+      "features": {
+        "elo_difference": 51.37755457956996,
+        "last5_points_difference": 0.20000000000000007,
+        "last5_goal_difference": 1.0
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.479286875475406,
+        "D": 0.23940727427508116,
+        "A": 0.28130585024951277
+      },
+      "features": {
+        "elo_difference": 22.13273146338156,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": 0.19999999999999996
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.378601015923173,
+        "D": 0.2574998643035053,
+        "A": 0.3638991197733216
+      },
+      "features": {
+        "elo_difference": -13.34354326067637,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -1.4
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.4549505315056296,
+        "D": 0.2426740065838587,
+        "A": 0.3023754619105115
+      },
+      "features": {
+        "elo_difference": 17.729770481826108,
+        "last5_points_difference": 0.4,
+        "last5_goal_difference": -0.20000000000000007
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.4215297717917218,
+        "D": 0.25479255900061404,
+        "A": 0.32367766920766405
+      },
+      "features": {
+        "elo_difference": 18.615881836626386,
+        "last5_points_difference": -0.8,
+        "last5_goal_difference": -1.2000000000000002
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.5907863378138103,
+        "D": 0.2225071041841522,
+        "A": 0.18670655800203748
+      },
+      "features": {
+        "elo_difference": 128.53482362822797,
+        "last5_points_difference": -0.3999999999999999,
+        "last5_goal_difference": 0.0
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.39037334371801846,
+        "D": 0.2588276609499284,
+        "A": 0.3507989953320532
+      },
+      "features": {
+        "elo_difference": 4.479494625652478,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.2723433649474607,
+        "D": 0.2476468088302205,
+        "A": 0.4800098262223189
+      },
+      "features": {
+        "elo_difference": -113.81861924732902,
+        "last5_points_difference": -1.0,
+        "last5_goal_difference": -1.4
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.15838543781512263,
+        "D": 0.22295737751810618,
+        "A": 0.6186571846667711
+      },
+      "features": {
+        "elo_difference": -220.87270798108307,
+        "last5_points_difference": -2.2,
+        "last5_goal_difference": -2.4000000000000004
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.3211926691197868,
+        "D": 0.24756055571541472,
+        "A": 0.4312467751647986
+      },
+      "features": {
+        "elo_difference": -83.04517465189019,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.3856638488922209,
+        "D": 0.2529891011652393,
+        "A": 0.3613470499425398
+      },
+      "features": {
+        "elo_difference": -27.70939545497754,
+        "last5_points_difference": -0.8,
+        "last5_goal_difference": -0.8
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.4313274415890656,
+        "D": 0.24858157486571197,
+        "A": 0.3200909835452223
+      },
+      "features": {
+        "elo_difference": 8.527814611065196,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -0.6000000000000001
+      }
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Tottenham Hotspur FC",
+      "probabilities": {
+        "H": 0.5472258800785502,
+        "D": 0.22743505171438125,
+        "A": 0.2253390682070685
+      },
+      "features": {
+        "elo_difference": 77.03748444971984,
+        "last5_points_difference": 0.4,
+        "last5_goal_difference": 0.3999999999999999
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
+      "probabilities": {
+        "H": 0.2777363465145841,
+        "D": 0.24171378213142958,
+        "A": 0.4805498713539862
+      },
+      "features": {
+        "elo_difference": -125.07117372525022,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": -0.7999999999999999
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Arsenal FC",
+      "probabilities": {
+        "H": 0.11647802201306394,
+        "D": 0.1963609294932698,
+        "A": 0.6871610484936663
+      },
+      "features": {
+        "elo_difference": -301.1216092053087,
+        "last5_points_difference": -2.0,
+        "last5_goal_difference": -2.0
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Aston Villa FC",
+      "probabilities": {
+        "H": 0.28194294897552874,
+        "D": 0.23920876879094036,
+        "A": 0.47884828223353076
+      },
+      "features": {
+        "elo_difference": -143.4401374667459,
+        "last5_points_difference": -0.4,
+        "last5_goal_difference": -0.19999999999999996
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Brentford FC",
+      "probabilities": {
+        "H": 0.23548491208057268,
+        "D": 0.24780394489512558,
+        "A": 0.5167111430243018
+      },
+      "features": {
+        "elo_difference": -119.60774498836236,
+        "last5_points_difference": -1.4,
+        "last5_goal_difference": -2.4
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "H": 0.19376590140467045,
+        "D": 0.24233392462176112,
+        "A": 0.5639001739735684
+      },
+      "features": {
+        "elo_difference": -134.45874121439033,
+        "last5_points_difference": -1.6,
+        "last5_goal_difference": -3.4000000000000004
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Chelsea FC",
+      "probabilities": {
+        "H": 0.2933828136735903,
+        "D": 0.2470698662664239,
+        "A": 0.45954732005998566
+      },
+      "features": {
+        "elo_difference": -114.29012371318436,
+        "last5_points_difference": -0.9999999999999999,
+        "last5_goal_difference": -0.7999999999999999
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Coventry City FC",
+      "probabilities": {
+        "H": 0.4423782869689494,
+        "D": 0.2407266883440964,
+        "A": 0.3168950246869542
+      },
+      "features": {
+        "elo_difference": -25.65992987014988,
+        "last5_points_difference": -0.19999999999999996,
+        "last5_goal_difference": 0.6000000000000001
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Crystal Palace FC",
+      "probabilities": {
+        "H": 0.3770356769461733,
+        "D": 0.24766510483632515,
+        "A": 0.3752992182175016
+      },
+      "features": {
+        "elo_difference": -54.90475298633828,
+        "last5_points_difference": -0.4,
+        "last5_goal_difference": -0.19999999999999996
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Everton FC",
+      "probabilities": {
+        "H": 0.2837284403722183,
+        "D": 0.25376905823803503,
+        "A": 0.4625025013897468
+      },
+      "features": {
+        "elo_difference": -90.38102771039621,
+        "last5_points_difference": -1.4,
+        "last5_goal_difference": -1.7999999999999998
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Fulham FC",
+      "probabilities": {
+        "H": 0.3535270912338082,
+        "D": 0.24798325222285503,
+        "A": 0.39848965654333673
+      },
+      "features": {
+        "elo_difference": -59.30771396789373,
+        "last5_points_difference": 0.0,
+        "last5_goal_difference": -0.6
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Hull City AFC",
+      "probabilities": {
+        "H": 0.32287939140577665,
+        "D": 0.25664888444742656,
+        "A": 0.42047172414679684
+      },
+      "features": {
+        "elo_difference": -58.421602613093455,
+        "last5_points_difference": -1.2000000000000002,
+        "last5_goal_difference": -1.6
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Ipswich Town FC",
+      "probabilities": {
+        "H": 0.49230661448669405,
+        "D": 0.24383142494203708,
+        "A": 0.26386196057126887
+      },
+      "features": {
+        "elo_difference": 51.49733917850813,
+        "last5_points_difference": -0.7999999999999999,
+        "last5_goal_difference": -0.3999999999999999
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Leeds United FC",
+      "probabilities": {
+        "H": 0.2944703929220732,
+        "D": 0.256751350407858,
+        "A": 0.44877825667006865
+      },
+      "features": {
+        "elo_difference": -72.55798982406736,
+        "last5_points_difference": -1.4,
+        "last5_goal_difference": -2.0
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Liverpool FC",
+      "probabilities": {
+        "H": 0.19286671335346037,
+        "D": 0.23062893012561514,
+        "A": 0.5765043565209245
+      },
+      "features": {
+        "elo_difference": -190.85610369704887,
+        "last5_points_difference": -1.4,
+        "last5_goal_difference": -1.7999999999999998
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Manchester City FC",
+      "probabilities": {
+        "H": 0.10553446525453787,
+        "D": 0.19536262389029851,
+        "A": 0.6991029108551636
+      },
+      "features": {
+        "elo_difference": -297.9101924308029,
+        "last5_points_difference": -2.6,
+        "last5_goal_difference": -2.8
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Manchester United FC",
+      "probabilities": {
+        "H": 0.23306631310157985,
+        "D": 0.23623046141837392,
+        "A": 0.5307032254800462
+      },
+      "features": {
+        "elo_difference": -160.08265910161003,
+        "last5_points_difference": -0.6,
+        "last5_goal_difference": -1.2
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Newcastle United FC",
+      "probabilities": {
+        "H": 0.28971558169018496,
+        "D": 0.24992246859525616,
+        "A": 0.4603619497145589
+      },
+      "features": {
+        "elo_difference": -104.74687990469738,
+        "last5_points_difference": -1.2000000000000002,
+        "last5_goal_difference": -1.2
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Nottingham Forest FC",
+      "probabilities": {
+        "H": 0.3315148398534944,
+        "D": 0.2512496047610807,
+        "A": 0.41723555538542484
+      },
+      "features": {
+        "elo_difference": -68.50966983865464,
+        "last5_points_difference": -0.6,
+        "last5_goal_difference": -1.0
+      }
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Sunderland AFC",
+      "probabilities": {
+        "H": 0.3444560838566056,
+        "D": 0.24757441674721428,
+        "A": 0.4079694993961801
+      },
+      "features": {
+        "elo_difference": -77.03748444971984,
+        "last5_points_difference": -0.4,
+        "last5_goal_difference": -0.3999999999999999
+      }
+    }
+  ]
+}

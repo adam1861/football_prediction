@@ -1,6 +1,8 @@
 # Can pre-match team strength beat historical home advantage?
 
-A reproducible data science experiment predicting **home win / draw / away win** in the English Premier League. A Next.js dashboard lets a reviewer inspect the complete held-out season. It serves a checked-in experiment export; no model service or API key is needed.
+**[Open the match predictor](https://football-forecast-lab.vercel.app/#predict)** — choose a home team, choose an away team, then press **Predict match** for home-win, draw and away-win probabilities. Swap the teams to change the venue. The model explanation shows each team's Elo and recent form; the backtest below provides evaluation evidence.
+
+The site uses a reproducible OpenFootball data pipeline and checked-in model outputs. No separate model service or API key is needed. **The current public source is delayed:** results stop at **2026-09-20** in the **2026-12-09** snapshot, with 90 past-dated fixtures lacking results. The UI and prediction API flag this explicitly; its outputs are dated scenario estimates, not current match forecasts.
 
 **Example backtest prediction:** Burnley FC vs Manchester City FC, **2023-08-11**. Model `elo-form-logit-v1`: home **11.6%**, draw **19.0%**, away **69.5%**. Observed result: Burnley 0–3 Manchester City. Probabilities are reconstructed using earlier results, not forecasts published at the time. Display rounding can sum to 100.1%.
 
@@ -21,6 +23,7 @@ python3.12 -m venv .venv
 python -m pip install -r requirements.txt
 python -m experiment.download
 python -m experiment.train
+python -m experiment.predict
 python -m unittest discover -s tests -v
 npm ci
 npm run build
@@ -30,11 +33,28 @@ npm start
 
 Open `http://localhost:3000`. For local editing use `npm run dev`. `python -m experiment.train` also downloads missing inputs, so the explicit download step is optional. Downloads are cached under ignored `data/raw/` and verified against checked-in SHA-256 hashes; mismatches fail instead of silently changing the dataset. No raw inputs, virtual environment, or credentials are committed.
 
-The experiment overwrites [reports/experiment.json](reports/experiment.json) deterministically, without timestamps. It contains all 380 probabilities, observed outcomes, pre-match features, validation results, fitted scaling and coefficients, metrics, audit outcomes, and a source/implementation fingerprint. The dashboard imports that file at build time. Retrain **then rebuild** to update it; `/backtest.json` exposes the same complete export. No unverified pickle needs to be loaded.
+The experiment overwrites [reports/experiment.json](reports/experiment.json) deterministically, without timestamps. It contains all 380 probabilities, observed outcomes, pre-match features, validation results, fitted scaling and coefficients, metrics, audit outcomes, and a source/implementation fingerprint. The backtest dashboard imports that file at build time. Retrain **then rebuild** to update it; `/backtest.json` exposes the same complete export. No unverified pickle needs to be loaded.
+
+## Refresh the team-selection pipeline
+
+```bash
+# Advance the inference source revision and UTC date; leaves the backtest fixed.
+python -m experiment.predict --refresh
+# Or reproduce the checked-in serving snapshot from immutable source URLs.
+python -m experiment.predict
+# Rebuild the website to publish a changed snapshot.
+npm run build
+```
+
+The refresh resolves the newest OpenFootball revision, downloads 2024–25 onward, records URLs/checksums in `data/inference-manifest.json`, validates fixtures and both supported score formats, excludes unfinished/today/future matches, then rebuilds Elo and last-five recorded form from 2017 onward. Only the latest listed season's 20 clubs are selectable. It applies the **same frozen classifier fitted through 2023-05-28** to all 380 ordered club pairs and writes `reports/matchups.json`; no test labels are used for tuning or refitting. Failed input validation preserves the last usable serving export. The original experiment's metrics and predictions remain unchanged.
+
+Source freshness is checked separately from download success. More than seven days between the latest result and snapshot date triggers a warning; past-dated fixtures without results are counted. The browser and API recheck age against today's UTC date so an old deployment cannot remain labeled fresh. This pipeline cannot recover unpublished results: a fresh download is not proof of current team form. Reliable current forecasts remain blocked by the provider's incomplete coverage; a fresher, suitably licensed provider would be needed to resolve that gap.
+
+The form calls `GET /api/predict?home=Arsenal%20FC&away=Chelsea%20FC`. The endpoint validates both club names and rejects identical/unknown clubs with HTTP 400. It returns model-generated probabilities, source date, model version and freshness metadata. `/model-snapshot.json` exposes the reproducible serving artifact. All pairings are hypothetical; no scheduled fixture or predicted score is implied. Data refresh and deployment are **explicit commands**, not an unattended scheduled service.
 
 ## Data and reuse
 
-One dataset: [OpenFootball `football.json`](https://github.com/openfootball/football.json), English Premier League results, **2017–18 through 2023–24**, 2,660 matches, 20 teams and 380 fixtures per season. Only date, home/away team and full-time goals are used; kickoff time, halftime scores, odds and other competitions are excluded.
+One dataset: [OpenFootball `football.json`](https://github.com/openfootball/football.json), English Premier League results, **2017–18 through 2023–24**, 2,660 matches, 20 teams and 380 fixtures per season. The serving pipeline additionally ingests 2024–25, 2025–26 and the incomplete 2026–27 season from this same dataset, pinned separately in [data/inference-manifest.json](data/inference-manifest.json). Only date, home/away team and full-time goals are used; kickoff time, halftime scores, odds and other competitions are excluded.
 
 The source is pinned to revision `e0819dc1af0f2e38c95e7c402529725d16316b71`. [data/manifest.json](data/manifest.json) records each immutable URL and checksum. OpenFootball publishes these data under [CC0 1.0 Universal](https://github.com/openfootball/football.json/blob/e0819dc1af0f2e38c95e7c402529725d16316b71/LICENSE.md), permitting reuse and redistribution, including commercial reuse, subject to CC0's terms and limitations. A copy is retained at [data/LICENSE-CC0.txt](data/LICENSE-CC0.txt). Credit: OpenFootball and its contributors. Team names are text; no club logos, player photographs or third-party artwork are used in the current site.
 
@@ -75,6 +95,8 @@ Only one held-out season and one league were evaluated; no confidence intervals 
 ## Project map and contribution
 
 - [experiment/train.py](experiment/train.py): features, temporal experiment, model fitting, evaluation, and export.
+- [experiment/predict.py](experiment/predict.py): inference refresh/replay, freshness checks and serving export.
+- [components/match-predictor.tsx](components/match-predictor.tsx), [app/api/predict/route.ts](app/api/predict/route.ts): team selection and validated probability requests.
 - [experiment/download.py](experiment/download.py), [data/manifest.json](data/manifest.json): checksum-pinned data acquisition.
 - [reports/experiment.json](reports/experiment.json): generated evidence and portable model parameters.
 - [app/page.tsx](app/page.tsx), [components/predictions-dashboard.tsx](components/predictions-dashboard.tsx): metrics, failure case, searchable/paginated backtest cards with actual probabilities.

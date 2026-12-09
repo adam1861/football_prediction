@@ -1,4 +1,6 @@
-# Local review and publication audit
+# Initial local review and publication audit
+
+This is the original pre-push/deployment verification record. The site has since been pushed and deployed. See [PIPELINE.md](PIPELINE.md) for the subsequent team selector, inference API and refresh pipeline.
 
 Review branch: `portfolio/reproducible-backtest`. Nothing has been pushed, merged or deployed. Existing `main` and its two original commits remain intact.
 

@@ -2,9 +2,9 @@ import type { Metadata } from "next"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "Football Forecast Lab | Premier League backtest",
+  title: "Football Forecast Lab | Match Predictor",
   description:
-    "A reproducible three-outcome football experiment: historical frequencies versus Elo and form logistic regression, evaluated on a held-out season.",
+    "Choose home and away teams for model-generated football probabilities, with dated team form, source freshness checks and honest backtest results.",
 }
 
 export default function RootLayout({
